@@ -1,0 +1,127 @@
+name = "physio_proofs"
+version = "0.1.0"
+defaultTargets = ["PhysiologyDemo", "Physiology", "Cell", "CellCli", "Intro", "IntroCli", "IntroCatalog", "Blood", "BloodCli", "BloodCatalog", "Circulation", "CirculationCli", "CirculationCatalog", "Respiration", "RespirationCli", "RespirationCatalog", "Digestion", "DigestionCli", "DigestionCatalog", "Metabolism", "MetabolismCli", "MetabolismCatalog", "Renal", "RenalCli", "RenalCatalog", "Sensation", "SensationCli", "SensationCatalog", "Neural", "NeuralCli", "NeuralCatalog", "Endocrine", "EndocrineCli", "EndocrineCatalog", "Reproduction", "ReproductionCli", "ReproductionCatalog", "Lifespan", "LifespanCli", "LifespanCatalog", "verify_rule"]
+
+[[lean_lib]]
+name = "PhysiologyDemo"
+
+[[lean_lib]]
+name = "Physiology"
+
+[[lean_lib]]
+name = "Cell"
+
+[[lean_lib]]
+name = "CellCli"
+
+[[lean_lib]]
+name = "Intro"
+
+[[lean_lib]]
+name = "IntroCli"
+
+[[lean_lib]]
+name = "IntroCatalog"
+
+[[lean_lib]]
+name = "Blood"
+
+[[lean_lib]]
+name = "BloodCli"
+
+[[lean_lib]]
+name = "BloodCatalog"
+
+[[lean_lib]]
+name = "Circulation"
+
+[[lean_lib]]
+name = "CirculationCli"
+
+[[lean_lib]]
+name = "CirculationCatalog"
+
+[[lean_lib]]
+name = "Respiration"
+
+[[lean_lib]]
+name = "RespirationCli"
+
+[[lean_lib]]
+name = "RespirationCatalog"
+
+[[lean_lib]]
+name = "Digestion"
+
+[[lean_lib]]
+name = "DigestionCli"
+
+[[lean_lib]]
+name = "DigestionCatalog"
+
+[[lean_lib]]
+name = "Metabolism"
+
+[[lean_lib]]
+name = "MetabolismCli"
+
+[[lean_lib]]
+name = "MetabolismCatalog"
+
+[[lean_lib]]
+name = "Renal"
+
+[[lean_lib]]
+name = "RenalCli"
+
+[[lean_lib]]
+name = "RenalCatalog"
+
+[[lean_lib]]
+name = "Sensation"
+
+[[lean_lib]]
+name = "SensationCli"
+
+[[lean_lib]]
+name = "SensationCatalog"
+
+[[lean_lib]]
+name = "Neural"
+
+[[lean_lib]]
+name = "NeuralCli"
+
+[[lean_lib]]
+name = "NeuralCatalog"
+
+[[lean_lib]]
+name = "Endocrine"
+
+[[lean_lib]]
+name = "EndocrineCli"
+
+[[lean_lib]]
+name = "EndocrineCatalog"
+
+[[lean_lib]]
+name = "Reproduction"
+
+[[lean_lib]]
+name = "ReproductionCli"
+
+[[lean_lib]]
+name = "ReproductionCatalog"
+
+[[lean_lib]]
+name = "Lifespan"
+
+[[lean_lib]]
+name = "LifespanCli"
+
+[[lean_lib]]
+name = "LifespanCatalog"
+
+[[lean_exe]]
+name = "verify_rule"
+root = "Main"

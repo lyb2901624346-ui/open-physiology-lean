@@ -1,0 +1,342 @@
+{
+ "chapter": 7,
+ "corrections": [
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    2774
+   ],
+   "printed_pages": [
+    198
+   ],
+   "pdf_pages": [
+    221
+   ],
+   "issue": "TXT保留式号但表达式缺失",
+   "restored_expression": "C₆H₁₂O₆+6O₂→6CO₂+6H₂O+ΔH",
+   "review_status": "pdf_visual_checked",
+   "conditions": "完全氧化理想反应；ΔH为教材热释放记号，非带符号反应焓约定。",
+   "equation_number": "7-1"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    2787
+   ],
+   "printed_pages": [
+    198
+   ],
+   "pdf_pages": [
+    221
+   ],
+   "issue": "TXT保留式号但分式缺失",
+   "restored_expression": "RQ=n(CO₂ produced)/n(O₂ consumed)=V(CO₂ produced)/V(O₂ consumed)",
+   "review_status": "pdf_visual_checked",
+   "conditions": "同温、同压、同一时段净气体量；O₂耗量>0。整体气体交换比须区分RER。",
+   "equation_number": "7-2"
+  },
+  {
+   "kind": "collapsed_table",
+   "txt_lines": [
+    2778,
+    2779,
+    2780,
+    2781,
+    2782,
+    2783,
+    2784,
+    2785
+   ],
+   "printed_pages": [
+    198
+   ],
+   "pdf_pages": [
+    221
+   ],
+   "issue": "表7-1列粘连，CO₂下标漂移",
+   "restored_expression": "独立恢复物理/生物热价(kJ/g)、耗氧及CO₂生成(L/g)、RQ、氧热价(kJ/L)。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "保留教材舍入值，不强制所有列算术相等。"
+  },
+  {
+   "kind": "source_numeric_discrepancy",
+   "txt_lines": [
+    2783
+   ],
+   "printed_pages": [
+    198
+   ],
+   "pdf_pages": [
+    221
+   ],
+   "issue": "表7-1糖生物热价17.2 kJ/g与耗氧0.83 L/g相除约20.72 kJ/L，而所列氧热价21.1。",
+   "restored_expression": "各列按教材印刷值独立保存；不把近似表格当作精确恒等式。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "不自行更改原书数据。"
+  },
+  {
+   "kind": "collapsed_table",
+   "txt_lines": [
+    2790,
+    2791,
+    2792,
+    2793,
+    2794,
+    2795,
+    2796,
+    2797,
+    2798,
+    2799,
+    2800,
+    2801,
+    2802,
+    2803,
+    2804,
+    2805,
+    2806,
+    2807,
+    2808,
+    2809
+   ],
+   "printed_pages": [
+    199
+   ],
+   "pdf_pages": [
+    222
+   ],
+   "issue": "表7-2双栏被拼入同一行",
+   "restored_expression": "从原页逐行核对31个NPRQ点的氧热价，0.70→19.62，0.82→20.20，1.00→21.13 kJ/L。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "仅原表百份位网格；无插值，不反推个体底物比例。"
+  },
+  {
+   "kind": "source_numeric_discrepancy",
+   "txt_lines": [
+    2796,
+    2803,
+    2805,
+    2806,
+    2807
+   ],
+   "printed_pages": [
+    199
+   ],
+   "pdf_pages": [
+    222
+   ],
+   "issue": "糖及脂肪百分比某些行不精确合计100%；如0.79行29.00+70.10=99.10。",
+   "restored_expression": "氧热价列保持原样；不纳入不一致的底物占比列。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "不假定误差一定来自OCR，原版可见。"
+  },
+  {
+   "kind": "detached_isotope",
+   "txt_lines": [
+    2817,
+    2818,
+    2819,
+    2820,
+    2821,
+    2822,
+    2823,
+    2824,
+    2825,
+    2826
+   ],
+   "printed_pages": [
+    200,
+    201
+   ],
+   "pdf_pages": [
+    223,
+    224
+   ],
+   "issue": "双标记水同位素上下标脱离",
+   "restored_expression": "²H₂¹⁸O；²H随水代谢，¹⁸O随水与CO₂代谢。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "只记录方法原理，不提供实验给药及操作。"
+  },
+  {
+   "kind": "unit_restoration",
+   "txt_lines": [
+    2847,
+    2848,
+    2849,
+    2850
+   ],
+   "printed_pages": [
+    203
+   ],
+   "pdf_pages": [
+    226
+   ],
+   "issue": "体表面积的平方单位丢失；数字小数位分隔",
+   "restored_expression": "A(m²)=0.0061×h(cm)+0.0128×m(kg)−0.1529",
+   "review_status": "pdf_visual_checked",
+   "conditions": "历史经验估计式，非临床剂量计算。",
+   "equation_number": "7-3"
+  },
+  {
+   "kind": "collapsed_table",
+   "txt_lines": [
+    2853,
+    2854,
+    2855,
+    2856,
+    2857,
+    2858,
+    2859
+   ],
+   "printed_pages": [
+    203
+   ],
+   "pdf_pages": [
+    226
+   ],
+   "issue": "表7-4年龄分组和BMR数字连写、面积平方丢失",
+   "restored_expression": "单位kJ/(m²·h)，性别和年龄分组为参考均值。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "保留参考概念，不输出个体营养计划。"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    2864
+   ],
+   "printed_pages": [
+    203
+   ],
+   "pdf_pages": [
+    226
+   ],
+   "issue": "相对BMR计算只剩编号",
+   "restored_expression": "100%×(measured−reference)/reference",
+   "review_status": "pdf_visual_checked",
+   "conditions": "同单位、正参照值；不能以模型输出作诊断。",
+   "equation_number": "7-4"
+  },
+  {
+   "kind": "unit_restoration",
+   "txt_lines": [
+    2861,
+    2862,
+    2863,
+    2864
+   ],
+   "printed_pages": [
+    203
+   ],
+   "pdf_pages": [
+    226
+   ],
+   "issue": "基础代谢算例面积平方和单位丢失",
+   "restored_expression": "20.20 kJ/L × 14 L/h ÷ 1.6 m² = 176.75 kJ/(m²·h)",
+   "review_status": "pdf_visual_checked",
+   "conditions": "教材实验示例，按给定近似NPRQ。"
+  },
+  {
+   "kind": "collapsed_table",
+   "txt_lines": [
+    2897,
+    2898,
+    2899,
+    2900,
+    2901,
+    2902,
+    2903,
+    2904
+   ],
+   "printed_pages": [
+    207
+   ],
+   "pdf_pages": [
+    230
+   ],
+   "issue": "组织质量与静息/活动产热比例粘连",
+   "restored_expression": "分列恢复脑、内脏、骨骼肌及其他三列百分比；各列总计100%。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "代表性状态，不作个体预测。"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2905,
+    2906,
+    2907,
+    2908,
+    2909
+   ],
+   "printed_pages": [
+    207
+   ],
+   "pdf_pages": [
+    230
+   ],
+   "issue": "H⁺、Na⁺、K⁺上标脱离",
+   "restored_expression": "UCP介导H⁺顺梯度回到线粒体基质；Na⁺-K⁺-ATP酶。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "非战栗产热机制，不等同于ATP合成。"
+  },
+  {
+   "kind": "unit_restoration",
+   "txt_lines": [
+    2914,
+    2915,
+    2916
+   ],
+   "printed_pages": [
+    208
+   ],
+   "pdf_pages": [
+    231
+   ],
+   "issue": "不感蒸发分母面积平方独立漂移",
+   "restored_expression": "g/(h·m²)",
+   "review_status": "pdf_visual_checked",
+   "conditions": "不用于补液剂量。"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    2932,
+    2933,
+    2934,
+    2935,
+    2936,
+    2937,
+    2938
+   ],
+   "printed_pages": [
+    210,
+    211
+   ],
+   "pdf_pages": [
+    233,
+    234
+   ],
+   "issue": "图7-8图题分离，温敏神经元曲线和箭头未进入TXT",
+   "restored_expression": "热敏/冷敏细胞温度响应及调定点重设；区分调节性体温升高与散热不足。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "仅调定点教学模型，无诊断或治疗结论。"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2942,
+    2943,
+    2944
+   ],
+   "printed_pages": [
+    211
+   ],
+   "pdf_pages": [
+    234
+   ],
+   "issue": "冷习服段ATP酶离子标记脱离",
+   "restored_expression": "Na⁺-K⁺-ATP酶。",
+   "review_status": "pdf_visual_checked",
+   "conditions": "适应性机制描述，不提供极端冷热暴露操作。"
+  }
+ ],
+ "note": "关键公式、表格、单位和上下标复核；3条候选符号碎片为自动启发式结果，并非全部OCR问题。另记录原版数值不一致。"
+}

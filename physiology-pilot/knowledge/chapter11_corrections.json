@@ -1,0 +1,538 @@
+{
+ "chapter": 11,
+ "corrections": [
+  {
+   "kind": "table_column_alignment",
+   "txt_lines": [
+    4693,
+    4694,
+    4695,
+    4701,
+    4702,
+    4704,
+    4705,
+    4706,
+    4708,
+    4710,
+    4713,
+    4717,
+    4720,
+    4722,
+    4725,
+    4735,
+    4738,
+    4739,
+    4740,
+    4744,
+    4745,
+    4746
+   ],
+   "pdf_pages": [
+    361,
+    362
+   ],
+   "printed_pages": [
+    338,
+    339
+   ],
+   "issue": "表11-1跨页，激素来源、缩写及化学性质列连在一起，部分化学类别粒度不同。",
+   "restored_expression": "按激素标识整理主要来源和代表性化学类别；区分TH为含碘氨基酸衍生物、ADH/OT下丘脑合成、后叶释放。",
+   "conditions": "主要来源不是唯一来源；包括跨页附注，不把表列所有名称及固定组织比例硬编码。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_receptor_scope",
+   "txt_lines": [
+    4764,
+    4766,
+    4767,
+    4768,
+    4770,
+    4771,
+    4772,
+    4773,
+    4774,
+    4775,
+    4776,
+    4777,
+    4779,
+    4780,
+    4781,
+    4782,
+    4783
+   ],
+   "pdf_pages": [
+    365,
+    366,
+    378
+   ],
+   "printed_pages": [
+    342,
+    343,
+    355
+   ],
+   "issue": "表11-2将某些激素跨列，原表缩宫素还出现在酪氨酸激酶结合型一行；PDGF也跨列。这不能用OCR遗漏解释。",
+   "restored_expression": "缩宫素受体按本章正文Gq-PLC-IP3/Ca路径建模；PDGF不加入有争议归类；VP按V1a/V2、AngII按AT1代表性亚型区分；NO用可溶性GC。",
+   "conditions": "不把整表各行强制解读为激素唯一信号；明确受体亚型和代表机制。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_exponent",
+   "txt_lines": [
+    4805,
+    4806,
+    4807,
+    4808
+   ],
+   "pdf_pages": [
+    367
+   ],
+   "printed_pages": [
+    344
+   ],
+   "issue": "10的8次方指数在TXT中单列。图11-4给出级联示意。",
+   "restored_expression": "图示末级计数量级为10^8；代码仅对抽象已知输入、输出计数求精确比值。",
+   "conditions": "不将教材示意固定倍数用于个体糖原、热量、摄入或激素用量推算。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4820,
+    4821,
+    4822,
+    4823,
+    4824,
+    4825,
+    4826
+   ],
+   "pdf_pages": [
+    369
+   ],
+   "printed_pages": [
+    346
+   ],
+   "issue": "图11-7的反馈指向和正负号不能只从图题重建。",
+   "restored_expression": "靶腺到垂体及下丘脑的长反馈、垂体到下丘脑的短反馈、下丘脑自调节；部分生理阶段存在正反馈。",
+   "conditions": "模型仅表示结构和孤立趋势；反馈拓扑并非所有轴完全相同。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_and_anatomy",
+   "txt_lines": [
+    4836,
+    4837,
+    4839,
+    4840,
+    4841,
+    4842,
+    4843,
+    4845,
+    4846,
+    4847,
+    4848,
+    4849,
+    4850,
+    4851,
+    4852,
+    4853,
+    4854
+   ],
+   "pdf_pages": [
+    371
+   ],
+   "printed_pages": [
+    348
+   ],
+   "issue": "图11-9门脉和轴束路线、表11-3的下丘脑调节肽与垂体/靶腺列需核对。",
+   "restored_expression": "腺垂体由门脉调节，神经垂体由下丘脑轴突末梢释放；TRH、CRH、脉冲GnRH、GHRH、SST和多巴胺的对应方向。",
+   "conditions": "PRF具体成分在原文未确认；不人为指认为单一分子。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "receptor_and_feedback",
+   "txt_lines": [
+    4864,
+    4865,
+    4866,
+    4867,
+    4868,
+    4869,
+    4877,
+    4878
+   ],
+   "pdf_pages": [
+    373,
+    374,
+    375
+   ],
+   "printed_pages": [
+    350,
+    351,
+    352
+   ],
+   "issue": "GH-IGF轴及PRL调控的细胞机制须由多段共同理解。",
+   "restored_expression": "GHR为激酶相关受体，GH与IGF-1反馈参与生长轴；PRL基础分泌以多巴胺抑制为重要因素。",
+   "conditions": "只作生理机制，不编码生长增强方案或催乳药物。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4880,
+    4882,
+    4883,
+    4884,
+    4885,
+    4886,
+    4889,
+    4891,
+    4892,
+    4893,
+    4894,
+    4895
+   ],
+   "pdf_pages": [
+    371,
+    376,
+    377,
+    378
+   ],
+   "printed_pages": [
+    348,
+    353,
+    354,
+    355
+   ],
+   "issue": "升压素和缩宫素图中信号方向、受体亚型、Ca²⁺价数被拆开。",
+   "restored_expression": "ADH/OT由下丘脑神经元合成；VP的V2支持集合管水通透性，V1a支持血管收缩；OT的Gq-Ca信号参与射乳和分娩相关反射。",
+   "conditions": "只表示正常原理，不用于补液、测压、刺激、催产或药物。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbols",
+   "txt_lines": [
+    4916,
+    4917,
+    4918,
+    4919,
+    4920,
+    4921,
+    4922,
+    4923,
+    4925,
+    4926,
+    4927,
+    4928,
+    4929,
+    4930,
+    4931
+   ],
+   "pdf_pages": [
+    380,
+    381
+   ],
+   "printed_pages": [
+    357,
+    358
+   ],
+   "issue": "图11-14中的转运位置及Na⁺、I⁻符号脱落。",
+   "restored_expression": "NIS理想计量2Na⁺:1I⁻、每事件净+1个基本电荷；TPO碘化及偶联，Tg内T3/T4储存、释放及碘回收。",
+   "conditions": "分子计数不等于饮食碘、吸收率、通量或用药计算。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "derived_arithmetic",
+   "txt_lines": [
+    4934,
+    4935,
+    4936,
+    4937,
+    4938
+   ],
+   "pdf_pages": [
+    381
+   ],
+   "printed_pages": [
+    358
+   ],
+   "issue": "结合/游离、T3/T4/rT3及清除时间尺度需区分。",
+   "restored_expression": "绑定比例模型只在提供抽象总量和比例时守恒分解，结合加游离等于总量；T4经不同位点脱碘生成T3或rT3。",
+   "conditions": "不从总激素估算个体游离浓度、诊断或剂量。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4942,
+    4943,
+    4944,
+    4945,
+    4946,
+    4947,
+    4967,
+    4968,
+    4969,
+    4970,
+    4973,
+    4975,
+    4978,
+    4980,
+    4982
+   ],
+   "pdf_pages": [
+    382,
+    384
+   ],
+   "printed_pages": [
+    359,
+    361
+   ],
+   "issue": "图11-15和表11-4的箭头有丢失、分行与作用/异常列混排。",
+   "restored_expression": "THR/RXR/TRE与转录调节的代表路线；各器官正常功能摘要。",
+   "conditions": "不把教材异常症状列变为病人分类器或体重、热量管理规则。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "feedback_scope",
+   "txt_lines": [
+    4988,
+    4989,
+    4990,
+    4991,
+    4992,
+    4993,
+    4994,
+    4997,
+    4998,
+    5000,
+    5003,
+    5004,
+    5005,
+    5007
+   ],
+   "pdf_pages": [
+    385,
+    386
+   ],
+   "printed_pages": [
+    362,
+    363
+   ],
+   "issue": "HPT轴图的促进/抑制箭头及碘离子的符号需复核。",
+   "restored_expression": "TH信号对TRH/TSH负反馈，TSH支持滤泡功能；高碘可暂时抑制有机化并可能脱逸。",
+   "conditions": "不沿用教材碘浓度阈值构造摄入、剂量、病人预测。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    5021,
+    5022,
+    5024,
+    5025,
+    5026,
+    5027,
+    5028,
+    5029,
+    5031,
+    5032,
+    5034,
+    5035,
+    5036,
+    5037,
+    5038
+   ],
+   "pdf_pages": [
+    387,
+    388
+   ],
+   "printed_pages": [
+    364,
+    365
+   ],
+   "issue": "PTH的肾钙、磷方向，骨重塑箭头和Ca价数缺失。",
+   "restored_expression": "PTH支持钙重吸收、减少磷近端重吸收、促进1α羟化；PTH经成骨谱系调节RANKL，持续/间歇信号具有不同骨重塑偏向。",
+   "conditions": "仅抽象时程机制，不保留剂量、注射或治疗安排。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    5040,
+    5041,
+    5042,
+    5043,
+    5044,
+    5045,
+    5046,
+    5047,
+    5052,
+    5055,
+    5057,
+    5061
+   ],
+   "pdf_pages": [
+    388,
+    389,
+    390
+   ],
+   "printed_pages": [
+    365,
+    366,
+    367
+   ],
+   "issue": "图11-18中的25与1α位点及器官、效应箭头需确认。",
+   "restored_expression": "D3→肝25羟化→肾1α羟化→钙三醇；PTH促进活化、钙三醇负反馈；高钙可促进CT。",
+   "conditions": "不得推导晒太阳时间、补充量、矿物质治疗或诊断。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    5066,
+    5067,
+    5068,
+    5069,
+    5071,
+    5072,
+    5084,
+    5085,
+    5086,
+    5087,
+    5095,
+    5098,
+    5099,
+    5101,
+    5110,
+    5111
+   ],
+   "pdf_pages": [
+    391,
+    394,
+    395
+   ],
+   "printed_pages": [
+    368,
+    371,
+    372
+   ],
+   "issue": "皮质三带、类固醇合成示意、HPA/RAAS及髓质输入分布于多个段落。",
+   "restored_expression": "皮质三带主要激素及共同原料；AngII和钾为ALD重要分泌信号；交感节前ACh激活髓质、GC调节PNMT。",
+   "conditions": "不把血钠低直接变为普遍促ALD规则，不推断用药或个体离子值。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    5123,
+    5124,
+    5125,
+    5126,
+    5127,
+    5128
+   ],
+   "pdf_pages": [
+    396,
+    397
+   ],
+   "printed_pages": [
+    373,
+    374
+   ],
+   "issue": "胰岛素前体加工与受体亚单位、IRS后两信号支路的关系需核对。",
+   "restored_expression": "一个假想充分加工的proinsulin产生一个成熟胰岛素与一个C肽；受体RTK后PI3K-Akt/GLUT4（典型肌脂组织）和MAPK信号。",
+   "conditions": "C肽等摩尔生成不代表循环浓度相等；不将肝细胞葡萄糖摄取机械套用GLUT4。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_and_diagram",
+   "txt_lines": [
+    5139,
+    5140,
+    5141,
+    5142,
+    5143,
+    5144,
+    5145,
+    5146,
+    5147,
+    5149,
+    5150,
+    5151,
+    5153,
+    5154,
+    5155,
+    5157,
+    5158,
+    5159,
+    5160,
+    5161,
+    5162,
+    5164,
+    5165,
+    5180,
+    5181,
+    5182,
+    5183,
+    5184,
+    5185
+   ],
+   "pdf_pages": [
+    398,
+    399,
+    400,
+    401
+   ],
+   "printed_pages": [
+    375,
+    376,
+    377,
+    378
+   ],
+   "issue": "表11-5/6的作用方向、图11-22双相、图11-23ATP敏感钾通道到Ca²⁺胞吐链被分列。",
+   "restored_expression": "β细胞代谢→ATP/ADP↑→KATP关闭→去极化→Ca²⁺通道→胞吐；胰岛素与胰高血糖素代表性效应及反馈方向按指定条件整理。",
+   "conditions": "教材GLUT2示意不能作为所有物种β细胞唯一葡萄糖转运体；不编码钳制刺激数值或临床血糖阈值；不推导个人控糖、饮食、药物。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_and_tissue_scope",
+   "txt_lines": [
+    5193,
+    5194,
+    5195,
+    5196,
+    5198,
+    5199,
+    5200,
+    5201,
+    5202,
+    5203,
+    5204,
+    5205,
+    5206,
+    5207,
+    5208,
+    5211,
+    5212,
+    5213
+   ],
+   "pdf_pages": [
+    402,
+    403,
+    404,
+    405
+   ],
+   "printed_pages": [
+    379,
+    380,
+    381,
+    382
+   ],
+   "issue": "脂质支路图与组织激素段含多组织、受体和实验结果，需保证物种与证据层级不外推。",
+   "restored_expression": "PLA2-AA-COX-PGG2/PGH2的代表性支路；脂肪、肌骨、心、肝、肾信号的概念；FGF23磷稳态相关。",
+   "conditions": "瘦素与脂联素仅作机制描述，省略任何减重、剂量及干预建议；骨钙素跨器官作用限定研究背景。",
+   "review_status": "pdf_visual_checked"
+  }
+ ]
+}

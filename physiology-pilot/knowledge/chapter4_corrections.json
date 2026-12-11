@@ -1,0 +1,453 @@
+{
+ "chapter": 4,
+ "corrections": [
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1591
+   ],
+   "printed_pages": [
+    107
+   ],
+   "pdf_pages": [
+    130
+   ],
+   "issue": "TXT equation reference without expression, restored from source image.",
+   "restored_expression": "Q = π*ΔP*r^4/(8*η*L)",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "4-1",
+   "conditions": "Steady laminar Newtonian flow in rigid circular tube; positive radius, length, viscosity."
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1591
+   ],
+   "printed_pages": [
+    107
+   ],
+   "pdf_pages": [
+    130
+   ],
+   "issue": "TXT equation reference without expression, restored from source image.",
+   "restored_expression": "Q = K*(r^4/L)*(P1-P2)",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "4-2",
+   "conditions": "K=π/(8η), same assumptions."
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1592,
+    1593,
+    1594,
+    1595
+   ],
+   "printed_pages": [
+    108
+   ],
+   "pdf_pages": [
+    131
+   ],
+   "issue": "TXT equation reference without expression, restored from source image.",
+   "restored_expression": "Re = ρ*V*D/η",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "4-3",
+   "conditions": "Dimensionless, consistent units; no universal pipe threshold."
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1599,
+    1600
+   ],
+   "printed_pages": [
+    108
+   ],
+   "pdf_pages": [
+    131
+   ],
+   "issue": "TXT equation reference without expression, restored from source image.",
+   "restored_expression": "Q = ΔP/R",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "4-4",
+   "conditions": "Positive prescribed resistance in simplified pressure-flow model."
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1600,
+    1601
+   ],
+   "printed_pages": [
+    108
+   ],
+   "pdf_pages": [
+    131
+   ],
+   "issue": "TXT equation reference without expression, restored from source image.",
+   "restored_expression": "R = 8*η*L/(π*r^4)",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "4-5",
+   "conditions": "Same assumptions as 4-1; inverse radius fourth power with other factors fixed."
+  },
+  {
+   "kind": "formula_verified",
+   "txt_lines": [
+    1687,
+    1688,
+    1689,
+    1690
+   ],
+   "printed_pages": [
+    117
+   ],
+   "pdf_pages": [
+    140
+   ],
+   "issue": "4-6 present; source image verifies four signs.",
+   "restored_expression": "EFP=(Pc+πi)-(Pi+πc)",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "4-6",
+   "conditions": "Classical four pressure model; sign is model direction only."
+  },
+  {
+   "kind": "table_rows_recovered",
+   "txt_lines": [
+    1190,
+    1191,
+    1192,
+    1193,
+    1194,
+    1195,
+    1196,
+    1197,
+    1198,
+    1199,
+    1200,
+    1201,
+    1202,
+    1203,
+    1204,
+    1205,
+    1206,
+    1207,
+    1208,
+    1209,
+    1210
+   ],
+   "printed_pages": [
+    81
+   ],
+   "pdf_pages": [
+    104
+   ],
+   "issue": "表4-1行列及上下标合并，减慢射血备注分离。",
+   "restored_expression": "恢复七时相的瓣膜、容积趋势和流动方向；逆瞬时压差仍可继续射血。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_area_exponents",
+   "txt_lines": [
+    1220,
+    1222,
+    1225
+   ],
+   "printed_pages": [
+    82
+   ],
+   "pdf_pages": [
+    105
+   ],
+   "issue": "心指数面积上标脱落。",
+   "restored_expression": "m²；L/(min·m²)",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    1245,
+    1247,
+    1261,
+    1263,
+    1265,
+    1267,
+    1269,
+    1271,
+    1273,
+    1275
+   ],
+   "printed_pages": [
+    85,
+    86
+   ],
+   "pdf_pages": [
+    108,
+    109
+   ],
+   "issue": "钙离子价标分离。",
+   "restored_expression": "Ca²⁺与耦联、回收关系",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    1335,
+    1337,
+    1339,
+    1341,
+    1343,
+    1345,
+    1347,
+    1349,
+    1351,
+    1353,
+    1355,
+    1357,
+    1359,
+    1361,
+    1363,
+    1365,
+    1367
+   ],
+   "printed_pages": [
+    91
+   ],
+   "pdf_pages": [
+    114
+   ],
+   "issue": "静息与0期离子价标分离。",
+   "restored_expression": "K⁺、Na⁺、IK1、INa",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "interleaved_qr_caption",
+   "txt_lines": [
+    1370,
+    1371,
+    1372,
+    1373,
+    1374
+   ],
+   "printed_pages": [
+    92
+   ],
+   "pdf_pages": [
+    115
+   ],
+   "issue": "动画及图4-9图注插入正文。",
+   "restored_expression": "由+30 mV附近复极至约0 mV",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    1375,
+    1377,
+    1379,
+    1383,
+    1385,
+    1387,
+    1390,
+    1392,
+    1394,
+    1396,
+    1398,
+    1400,
+    1402,
+    1404,
+    1406,
+    1408,
+    1410,
+    1412,
+    1414,
+    1416,
+    1418,
+    1420
+   ],
+   "printed_pages": [
+    92,
+    93
+   ],
+   "pdf_pages": [
+    115,
+    116
+   ],
+   "issue": "动作电位价标与下标错位。",
+   "restored_expression": "Na⁺、K⁺、Ca²⁺、INa、ICa-L、Ito、IKr、IKs、IK1",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "sa_phase_mapping",
+   "txt_lines": [
+    1424,
+    1425,
+    1426,
+    1428,
+    1429,
+    1430,
+    1434,
+    1435,
+    1436,
+    1437,
+    1438,
+    1439,
+    1440
+   ],
+   "printed_pages": [
+    94
+   ],
+   "pdf_pages": [
+    117
+   ],
+   "issue": "图4-10和分离的电荷截断正文。",
+   "restored_expression": "0期ICa-L；3期IK；4期IK衰减、If、ICa-T；无明显1、2期",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "interleaved_figure_caption",
+   "txt_lines": [
+    1455,
+    1456,
+    1457,
+    1458,
+    1459,
+    1460
+   ],
+   "printed_pages": [
+    96
+   ],
+   "pdf_pages": [
+    119
+   ],
+   "issue": "图4-12图注混入复极说明。",
+   "restored_expression": "分离图注并恢复ARP、LRP、ERP、RRP、SNP对应关系",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_density_exponent",
+   "txt_lines": [
+    1593,
+    1594,
+    1595
+   ],
+   "printed_pages": [
+    108
+   ],
+   "pdf_pages": [
+    131
+   ],
+   "issue": "密度三次上标脱落。",
+   "restored_expression": "g/cm³，Re无量纲",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "interleaved_figure_caption",
+   "txt_lines": [
+    1591
+   ],
+   "printed_pages": [
+    107
+   ],
+   "pdf_pages": [
+    130
+   ],
+   "issue": "图4-21插入漩涡等词。",
+   "restored_expression": "分离层流及湍流图注",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    1710,
+    1712,
+    1714,
+    1716,
+    1718,
+    1720,
+    1725,
+    1727,
+    1729,
+    1731
+   ],
+   "printed_pages": [
+    119,
+    120
+   ],
+   "pdf_pages": [
+    142,
+    143
+   ],
+   "issue": "交感/迷走通路价标分离。",
+   "restored_expression": "Ca²⁺、Na⁺、K⁺；β1与M受体作用",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "figure_number_typo",
+   "txt_lines": [
+    1750
+   ],
+   "printed_pages": [
+    123
+   ],
+   "pdf_pages": [
+    146
+   ],
+   "issue": "图号4-31错误连接。",
+   "restored_expression": "图4-31",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "clinical_table_not_formalized",
+   "txt_lines": [
+    1623,
+    1624,
+    1625,
+    1626,
+    1627,
+    1628,
+    1629,
+    1630,
+    1631,
+    1632
+   ],
+   "printed_pages": [
+    111
+   ],
+   "pdf_pages": [
+    134
+   ],
+   "issue": "血压分类列紧连且适用标准会改变。",
+   "restored_expression": "记录位置，不实施诊断分类",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "duplicated_characters",
+   "txt_lines": [
+    1867,
+    1868,
+    1869,
+    1870,
+    1871,
+    1872,
+    1873,
+    1874,
+    1875,
+    1876,
+    1877,
+    1878,
+    1879
+   ],
+   "printed_pages": [
+    134
+   ],
+   "pdf_pages": [
+    157
+   ],
+   "issue": "章末题干字符倍增，含病例及临床措施。",
+   "restored_expression": "排除噪声，不复制原题或建立临床决策模型",
+   "review_status": "txt_artifact_flagged"
+  }
+ ],
+ "note": "Only 4-1 through 4-5 are absent; 4-6 was present and visually verified. Private source files remain unchanged; automated candidates are not confirmed error counts."
+}

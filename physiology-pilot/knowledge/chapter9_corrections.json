@@ -1,0 +1,270 @@
+{
+ "chapter": 9,
+ "corrections": [
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    3682,
+    3686
+   ],
+   "printed_pages": [
+    254
+   ],
+   "pdf_pages": [
+    277
+   ],
+   "issue": "TXT保留相似三角形叙述但缺少式9-1比例式。",
+   "restored_expression": "AB/Bn = ab/nb；nb=15 mm，ab=15·AB/Bn。",
+   "conditions": "物距从节点量起，取像高绝对值；明确单位。",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "9-1"
+  },
+  {
+   "kind": "detached_exponent",
+   "txt_lines": [
+    3793,
+    3794,
+    3795,
+    3796,
+    3797
+   ],
+   "printed_pages": [
+    265
+   ],
+   "pdf_pages": [
+    288
+   ],
+   "issue": "指数0.1被识别为独立字符。",
+   "restored_expression": "10^0.1≈1.2589；十进制视力=1/最小视角(角分)。",
+   "conditions": "不把logMAR直接当十进制视力。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbols",
+   "txt_lines": [
+    3742,
+    3744,
+    3746,
+    3748,
+    3755,
+    3760,
+    3762,
+    3764,
+    3766
+   ],
+   "printed_pages": [
+    261,
+    262
+   ],
+   "pdf_pages": [
+    284,
+    285
+   ],
+   "issue": "正负号和离子价数脱离正文。",
+   "restored_expression": "Na⁺、K⁺、Ca²⁺；暗处CNG开放，受光后cGMP下降、CNG关闭、超极化。PDE水解cGMP为5′-GMP。",
+   "conditions": "相对暗态，等级性电位；不把感光细胞的超极化当成静息放电频率增加。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "superscripts_and_rounded_values",
+   "txt_lines": [
+    3825,
+    3826,
+    3828,
+    3829,
+    3830
+   ],
+   "printed_pages": [
+    268
+   ],
+   "pdf_pages": [
+    291
+   ],
+   "issue": "面积单位平方指数脱落；原文面积比与杠杆比均舍入。",
+   "restored_expression": "55 mm²/3.2 mm²=17.1875；×1.3=22.34375。原文先取17.2，再取22.4。",
+   "conditions": "保留原文近似值，规则按输入精确整数分数输出；增压不是能量增益。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "model_vs_empirical",
+   "txt_lines": [
+    3822
+   ],
+   "printed_pages": [
+    267
+   ],
+   "pdf_pages": [
+    290
+   ],
+   "issue": "同段并列理想管共振规律与经验值，不能用其机械相等性判定OCR错误。",
+   "restored_expression": "λ=4L，理想f=v/(4L)；L=25 mm、v=340000 mm/s得到3400 Hz；书中经验最佳共振约3800 Hz。",
+   "conditions": "真实耳道非理想管，经验值并非强行更正。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbols",
+   "txt_lines": [
+    3857,
+    3858,
+    3859,
+    3860,
+    3862,
+    3864,
+    3865,
+    3866,
+    3867
+   ],
+   "printed_pages": [
+    271
+   ],
+   "pdf_pages": [
+    294
+   ],
+   "issue": "钾钙离子价数被拆开。",
+   "restored_expression": "K⁺内流 → 去极化 → 电压门控Ca²⁺通道 → 递质释放增多。",
+   "conditions": "典型内毛细胞，反方向偏转时相对减弱而非普遍绝对零。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "signed_voltage_and_ion_symbols",
+   "txt_lines": [
+    3874,
+    3875,
+    3876,
+    3877,
+    3878,
+    3879,
+    3880,
+    3882,
+    3883,
+    3884
+   ],
+   "printed_pages": [
+    272
+   ],
+   "pdf_pages": [
+    295
+   ],
+   "issue": "跨页文本拆散膜电位参考和离子价数。",
+   "restored_expression": "EP约+80 mV，胞内-80至-70 mV（相对外淋巴），顶部跨膜电压约-160至-150 mV；Na⁺-K⁺-2Cl⁻共转运。",
+   "conditions": "符号按胞内减胞外；电压差不等于完整的K⁺电化学驱动力。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    3625,
+    3626,
+    3627
+   ],
+   "printed_pages": [
+    247
+   ],
+   "pdf_pages": [
+    270
+   ],
+   "issue": "图9-4的四格适应性与感受野关系在TXT中未完全保留。",
+   "restored_expression": "小/快：麦斯纳；小/慢：默克尔；大/快：环层；大/慢：鲁菲尼。",
+   "conditions": "定性代表关系。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    3783,
+    3784,
+    3785,
+    3786
+   ],
+   "printed_pages": [
+    264
+   ],
+   "pdf_pages": [
+    287
+   ],
+   "issue": "图9-22的灰色缺损与线路位置不能由图题还原。",
+   "restored_expression": "视交叉鼻侧纤维交叉，颞侧不交叉；单侧视束理想横断同向对侧缺损。",
+   "conditions": "仅为理想化教学图，不能代替视野检查与诊断。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    3908,
+    3909,
+    3910,
+    3938,
+    3939
+   ],
+   "printed_pages": [
+    273,
+    275,
+    276
+   ],
+   "pdf_pages": [
+    296,
+    298,
+    299
+   ],
+   "issue": "图9-32与9-34的偏转、放电及方向关系在TXT图题中不充分。",
+   "restored_expression": "静纤毛朝动纤毛偏转时兴奋；水平眼震开始快相同旋向，充分适应后停止快相反向。",
+   "conditions": "假想前庭生理场景，不提供自行刺激测试步骤。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    3967,
+    3969,
+    3971,
+    3972
+   ],
+   "printed_pages": [
+    278
+   ],
+   "pdf_pages": [
+    301
+   ],
+   "issue": "书中酸味TRPP3与钠通道叙述及局部味觉敏感性易被编码为排他性的机制。",
+   "restored_expression": "酸味仅编码质子相关机制；咸味仅编码钠相关机制；不构造排他性舌味觉地图。甜/鲜/苦受体和共有级联保留。",
+   "conditions": "不把单一通道归属或人类所有味觉响应成为已证明的结论。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_superscripts",
+   "txt_lines": [
+    3944,
+    3945,
+    3947,
+    3948
+   ],
+   "printed_pages": [
+    276
+   ],
+   "pdf_pages": [
+    299
+   ],
+   "issue": "面积平方与离子价数脱落。",
+   "restored_expression": "5 cm²；Na⁺、Ca²⁺；嗅受体-G蛋白-cAMP阳离子电导。",
+   "conditions": "面积是教材近似值，不作个体计算。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "unmodeled_numeric_fragments",
+   "txt_lines": [
+    3956,
+    3957
+   ],
+   "printed_pages": [
+    277
+   ],
+   "pdf_pages": [
+    300
+   ],
+   "issue": "多种嗅阈数值及指数挤在独立行。",
+   "restored_expression": "不把这些阈值录入可执行数值规则；保留嗅阈依气味物质和个体变化的概念。",
+   "conditions": "未逐项视觉确认指数，避免猜测。",
+   "review_status": "pdf_text_aligned"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "chapter": 13,
+ "corrections": [
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    5419
+   ],
+   "pdf_pages": [
+    424
+   ],
+   "printed_pages": [
+    401
+   ],
+   "issue": "图13-1曲线无法仅凭图题重建。",
+   "restored_expression": "以成熟水平为参照，神经早期增长，淋巴先高后回落，生殖较迟加速。",
+   "conditions": "不用于个人预测、年龄界点或绝对器官大小。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "source_arithmetic_discrepancy",
+   "txt_lines": [
+    5420
+   ],
+   "pdf_pages": [
+    423
+   ],
+   "printed_pages": [
+    400
+   ],
+   "issue": "PDF与TXT均将P3至P97写为95%，并非OCR所致。",
+   "restored_expression": "理想连续尺度97−3=94个百分点，基点模型给9400。",
+   "conditions": "有限样本覆盖率另取决于分位数定义，不定义临床正常范围。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    5417,
+    5418,
+    5434
+   ],
+   "pdf_pages": [
+    423,
+    425
+   ],
+   "printed_pages": [
+    400,
+    402
+   ],
+   "issue": "青春期加速与生长板融合并非同一过程。",
+   "restored_expression": "区分开放这一结构条件、青春期激素效应、雌激素相关融合。",
+   "conditions": "不预测年龄、身高、给药或发育情况。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "mechanism_scope",
+   "txt_lines": [
+    5425,
+    5427
+   ],
+   "pdf_pages": [
+    424
+   ],
+   "printed_pages": [
+    401
+   ],
+   "issue": "动作和语言的典型时间并非普遍界点。",
+   "restored_expression": "保留运动类别、头尾和近远端方向、语言准备及发展阶段。",
+   "conditions": "不设置年龄阈值或评估个人。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "mechanism_relationship",
+   "txt_lines": [
+    5432,
+    5433,
+    5434,
+    5436,
+    5438
+   ],
+   "pdf_pages": [
+    425,
+    426
+   ],
+   "printed_pages": [
+    402,
+    403
+   ],
+   "issue": "多种激素及靶组织有阶段和机制差异。",
+   "restored_expression": "胎儿与出生后主要调节不同，TH支持GH–IGF及脑发育，持续过量GC影响三个层次。",
+   "conditions": "不推断化验、给药或治疗效果。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_taxonomy",
+   "txt_lines": [
+    5456,
+    5457
+   ],
+   "pdf_pages": [
+    428
+   ],
+   "printed_pages": [
+    405
+   ],
+   "issue": "图13-3的完整类别和相互关系需核对。",
+   "restored_expression": "十二项特征，区分相关性、诱导及改变特征后的实验结果。",
+   "conditions": "不是个人年龄评分、诊断或普遍因果保证。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_mechanism",
+   "txt_lines": [
+    5459
+   ],
+   "pdf_pages": [
+    428,
+    429
+   ],
+   "printed_pages": [
+    405,
+    406
+   ],
+   "issue": "图13-4包含多个细胞改变及SASP。",
+   "restored_expression": "区分增殖停滞、形态、分泌表型和辅助标志物；SASP可有不同情境作用。",
+   "conditions": "SA-β-gal单项不足以确证，不等同细胞死亡。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    5461,
+    5464,
+    5466,
+    5468,
+    5470,
+    5472,
+    5474,
+    5476
+   ],
+   "pdf_pages": [
+    429,
+    430
+   ],
+   "printed_pages": [
+    406,
+    407
+   ],
+   "issue": "器官增龄倾向和相关疾病描述相邻。",
+   "restored_expression": "保留储备及各系统代表性倾向。",
+   "conditions": "不作必然结局或个人检查判断。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "sequence_and_evidence",
+   "txt_lines": [
+    5478,
+    5480,
+    5482
+   ],
+   "pdf_pages": [
+    431
+   ],
+   "printed_pages": [
+    408
+   ],
+   "issue": "端粒、复制性衰老与应激性衰老须分区解释。",
+   "restored_expression": "TTAGGG完整重复为6 bp，端粒酶参与维持，应激性衰老可不依赖端粒缩短。",
+   "conditions": "仅理想序列算术，不是生物年龄、寿命或完整因果学说。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "research_scope",
+   "txt_lines": [
+    5484,
+    5486,
+    5488
+   ],
+   "pdf_pages": [
+    431,
+    432
+   ],
+   "printed_pages": [
+    408,
+    409
+   ],
+   "issue": "模型动物、人体观察及干预证据不能混用。",
+   "restored_expression": "只编码证据范围及活动相关生理适应。",
+   "conditions": "无摄入限制、热量目标、运动计划、补剂、药物或延寿预测。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "chapter_boundary",
+   "txt_lines": [
+    5499,
+    5500
+   ],
+   "pdf_pages": [
+    432,
+    433
+   ],
+   "printed_pages": [
+    409,
+    410
+   ],
+   "issue": "原索引将末尾推荐阅读计入正文。",
+   "restored_expression": "第十三章至TXT5499行、印刷409页；5500行起是后置书目。",
+   "conditions": "物理433页不计为该章正文。",
+   "review_status": "pdf_visual_checked"
+  }
+ ]
+}

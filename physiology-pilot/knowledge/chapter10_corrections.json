@@ -1,0 +1,442 @@
+{
+ "chapter": 10,
+ "corrections": [
+  {
+   "kind": "table_column_alignment",
+   "txt_lines": [
+    4012,
+    4013,
+    4015,
+    4017,
+    4018,
+    4019,
+    4020,
+    4021,
+    4022,
+    4023,
+    4024,
+    4025
+   ],
+   "pdf_pages": [
+    305
+   ],
+   "printed_pages": [
+    282
+   ],
+   "issue": "表10-1的功能、直径和速度被合并为长串。",
+   "restored_expression": "Aα 70–120，Aβ 30–70，Aγ 15–30，Aδ 12–30，B 3–15，C后根0.6–2.0，C交感0.7–2.3，速度单位m/s；附Lloyd-Hunt及髓鞘分类。",
+   "conditions": "保留教材区间和重叠，不从速度反推纤维；Aα行与Ⅰa/Ⅰb脚注的直径定义分开，未赋予统一精确直径。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4029,
+    4030,
+    4031,
+    4035
+   ],
+   "pdf_pages": [
+    306
+   ],
+   "printed_pages": [
+    283
+   ],
+   "issue": "图10-3马达和指向信息不能完整从图题获得。",
+   "restored_expression": "顺向经典快速微管运输→kinesin、末梢；逆向→dynein、胞体。",
+   "conditions": "代表性轴突微管运动，不涵盖所有马达和货物。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    4000,
+    4001,
+    4002
+   ],
+   "pdf_pages": [
+    303
+   ],
+   "printed_pages": [
+    280
+   ],
+   "issue": "教材胶质细胞与神经元总数比例存在数量级表述，需要专门实证核对。",
+   "restored_expression": "不将固定胶质/神经元数量比例或人脑绝对总数加入规则。",
+   "conditions": "不把排版恢复等同于科学核验。",
+   "review_status": "pdf_text_aligned"
+  },
+  {
+   "kind": "source_mechanism_limitation",
+   "txt_lines": [
+    4057
+   ],
+   "pdf_pages": [
+    308
+   ],
+   "printed_pages": [
+    285
+   ],
+   "issue": "星形胶质段GABA代谢酶的表述需进一步生化核对。",
+   "restored_expression": "仅编码已明确的谷氨酸摄取、谷氨酰胺合成和外环境稳态；未把该GABA酶链写成规则。",
+   "conditions": "保留原文问题而不猜测修正缺失证据。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbols",
+   "txt_lines": [
+    4071,
+    4073,
+    4078,
+    4079,
+    4080,
+    4082,
+    4085,
+    4087,
+    4089,
+    4091,
+    4093
+   ],
+   "pdf_pages": [
+    310,
+    311
+   ],
+   "printed_pages": [
+    287,
+    288
+   ],
+   "issue": "Ca价数脱落、Na-Ca交换体的符号分离。",
+   "restored_expression": "Ca²⁺进入触发囊泡释放，SNARE参与融合，synaptotagmin为钙感受蛋白。",
+   "conditions": "典型快速化学突触；释放量不拟作线性钙函数。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4111,
+    4112,
+    4114,
+    4115,
+    4116,
+    4117,
+    4123,
+    4125,
+    4126,
+    4127
+   ],
+   "pdf_pages": [
+    312,
+    313
+   ],
+   "printed_pages": [
+    289,
+    290
+   ],
+   "issue": "图10-8/9的EPSP、IPSP、同名肌与拮抗肌路线及触发区没有完整结构。",
+   "restored_expression": "同名肌直接兴奋，拮抗肌经抑制性中间神经元；EPSP沿树突衰减，始段为典型触发区。",
+   "conditions": "线性求和只用已换算到同一触发区和时刻的电压增量。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4143,
+    4144,
+    4145,
+    4146,
+    4148,
+    4149,
+    4151,
+    4152,
+    4154,
+    4155
+   ],
+   "pdf_pages": [
+    314,
+    315
+   ],
+   "printed_pages": [
+    291,
+    292
+   ],
+   "issue": "图10-10的钙信号、镁阻塞与AMPA效能方向在TXT中被拆散。",
+   "restored_expression": "经典CA1强钙信号→CaMKII→AMPA功能增加→LTP；较温和钙信号→磷酸酶→AMPA功能减弱→LTD。",
+   "conditions": "不将高低刺激频率或钙浓度绝对阈值普遍化。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_column_alignment",
+   "txt_lines": [
+    4181,
+    4182,
+    4183,
+    4184,
+    4186,
+    4188,
+    4190,
+    4191,
+    4194,
+    4196,
+    4197,
+    4203,
+    4217,
+    4221,
+    4225,
+    4227,
+    4229,
+    4231,
+    4233,
+    4235
+   ],
+   "pdf_pages": [
+    317
+   ],
+   "printed_pages": [
+    294
+   ],
+   "issue": "多受体与第二信使列、↑↓、离子符号混排。",
+   "restored_expression": "恢复代表性N、M、D、α、β、5-HT、腺苷、ATP、谷氨酸、GABA等受体的促离子/代谢型及主要信号。",
+   "conditions": "表注区分电导与胞质浓度；未对全部亚型和组织推断具体电位。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    4231,
+    4233,
+    4269,
+    4271
+   ],
+   "pdf_pages": [
+    317
+   ],
+   "printed_pages": [
+    294
+   ],
+   "issue": "表10-3在突触前GABA-B行列出IP3、DG变化，与一般化编码的风险需区分。",
+   "restored_expression": "仅以GABA-B为代谢型G蛋白关联信号，突触前可降低Ca进入、改变K电导；不把表中该行作为所有GABA-B的唯一第二信使。",
+   "conditions": "教学生理机制不等于药理或临床判断。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "derived_arithmetic",
+   "txt_lines": [
+    4299
+   ],
+   "pdf_pages": [
+    323
+   ],
+   "printed_pages": [
+    300
+   ],
+   "issue": "中枢延搁在正文通过时间扣除叙述，无独立编号公式。",
+   "restored_expression": "Δcentral = reaction - afferent - efferent - effector；均使用同次试验的微秒。",
+   "conditions": "剩余非负才在模型域；不由时延直接输出临床诊断或精确突触数。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbols",
+   "txt_lines": [
+    4316,
+    4317,
+    4318,
+    4319,
+    4320,
+    4321,
+    4322,
+    4323,
+    4324,
+    4325,
+    4328,
+    4329,
+    4332,
+    4333,
+    4334,
+    4335,
+    4336,
+    4337,
+    4338,
+    4339
+   ],
+   "pdf_pages": [
+    326
+   ],
+   "printed_pages": [
+    303
+   ],
+   "issue": "氯价数及ECl、Em的符号关系被散列。",
+   "restored_expression": "若ECl>Vm，纯被动Cl⁻通道趋向去极化（Cl⁻外流）；若ECl<Vm则趋向超极化（Cl⁻内流）。",
+   "conditions": "限单离子被动电导；去极化不等于兴奋、可能分流性抑制。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4347,
+    4348,
+    4349,
+    4350,
+    4351
+   ],
+   "pdf_pages": [
+    327
+   ],
+   "printed_pages": [
+    304
+   ],
+   "issue": "图10-18交叉位置和纤维排列在纯文本中难以恢复。",
+   "restored_expression": "后索内侧丘系主路于延髓接替后交叉；前外侧痛温觉主路于脊髓接替后交叉。",
+   "conditions": "单侧理想通路中断只作教学示意，保留节段及交叉距离的限制。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4394,
+    4395,
+    4396,
+    4397,
+    4398,
+    4399,
+    4400,
+    4401
+   ],
+   "pdf_pages": [
+    333,
+    334
+   ],
+   "printed_pages": [
+    310,
+    311
+   ],
+   "issue": "图10-21肌梭拉长与γ驱动对Ia放电的关系依图和正文共同确认。",
+   "restored_expression": "被动牵张↑Ia；γ在肌长固定时可↑Ia；仅α使肌梭松弛时↓Ia；共同激活维持敏感性。",
+   "conditions": "定性理想情境，不输出真实放电频率。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4427,
+    4428,
+    4429,
+    4430,
+    4431,
+    4432,
+    4433
+   ],
+   "pdf_pages": [
+    337,
+    338
+   ],
+   "printed_pages": [
+    314,
+    315
+   ],
+   "issue": "图10-26中实线/虚线及GABA/Glu/DA连接符号需视觉核对。",
+   "restored_expression": "直接通路降低输出核对丘脑抑制；间接通路增强该抑制；D1和D2的经典相反路径调节均偏向运动易化。",
+   "conditions": "不包含超直接、并行环或患者病理所有机制。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_column_alignment",
+   "txt_lines": [
+    4480,
+    4483,
+    4484,
+    4486,
+    4487,
+    4488,
+    4490,
+    4491,
+    4493,
+    4494,
+    4499,
+    4503,
+    4507,
+    4515,
+    4516,
+    4522,
+    4523,
+    4525,
+    4528,
+    4535,
+    4541,
+    4542
+   ],
+   "pdf_pages": [
+    343,
+    344
+   ],
+   "printed_pages": [
+    320,
+    321
+   ],
+   "issue": "表10-4跨页，效应器、胆碱能及肾上腺素能列错位风险较高。",
+   "restored_expression": "按明确靶点及受体分开，区分心脏β1、支气管β2、血管α1/β2、虹膜环/辐射肌等；体温性汗腺为交感胆碱能。",
+   "conditions": "选取代表性作用不把该表当完整的受体亚型清单；不编码膀胱β2为唯一主要亚型，也不做药效预测。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "reference_range",
+   "txt_lines": [
+    4597,
+    4598,
+    4599
+   ],
+   "pdf_pages": [
+    349,
+    350
+   ],
+   "printed_pages": [
+    326,
+    327
+   ],
+   "issue": "脑电频率、幅值与波形次序需对图10-30和原段。",
+   "restored_expression": "教材α 8–13、β 14–30、θ 4–7、δ 0.5–3 Hz；α阻断。",
+   "conditions": "教材区间间隙标记unlisted，不能用于临床脑电或睡眠分期。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    4615,
+    4616,
+    4617,
+    4620
+   ],
+   "pdf_pages": [
+    351,
+    352,
+    353
+   ],
+   "printed_pages": [
+    328,
+    329,
+    330
+   ],
+   "issue": "N1、N2、N3及REM脑电和整夜时相比例通过图10-32/33恢复。",
+   "restored_expression": "N2典型纺锤/K复合波，N3显著慢波，REM去同步化和肌张力降低；夜间多轮交替。",
+   "conditions": "不从单一EEG频段输出睡眠诊断。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    4658,
+    4659,
+    4660,
+    4661
+   ],
+   "pdf_pages": [
+    358
+   ],
+   "printed_pages": [
+    335
+   ],
+   "issue": "图10-35/36表示经典语言中枢；原段有关失语类型描述不能替代完整现代分类。",
+   "restored_expression": "仅编码经典孤立区假想功能对照及视觉输入到语言输出的大致网络；不编码传导性失语的简化症状推断。",
+   "conditions": "现实语言功能为分布式网络，不可诊断或定位个体损害。",
+   "review_status": "pdf_visual_checked"
+  }
+ ]
+}

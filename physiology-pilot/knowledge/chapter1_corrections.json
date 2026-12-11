@@ -1,0 +1,174 @@
+{
+ "chapter": 1,
+ "corrections": [
+  {
+   "kind": "duplicated_ocr_characters",
+   "txt_lines": [
+    102,
+    103,
+    104,
+    105
+   ],
+   "pdf_page": 35,
+   "printed_page": 12,
+   "review_status": "pdf_visual_checked",
+   "correction": "原页为单一思考题标题及三条各自独立的题目；剔除重复字。TXT和PDF文字层的重复不是原页实际重复。"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    74,
+    75,
+    76,
+    77,
+    78
+   ],
+   "pdf_page": 32,
+   "printed_page": 9,
+   "review_status": "pdf_visual_checked",
+   "correction": "代谢调节物质 CO₂、NO、H⁺；第75、77行的加号为 H⁺ 上标碎片。"
+  },
+  {
+   "kind": "line_wrap_or_figure_interleaving",
+   "txt_lines": [
+    49,
+    50,
+    70,
+    71,
+    72,
+    76,
+    77,
+    78,
+    95,
+    96
+   ],
+   "pdf_pages": [
+    29,
+    30,
+    32,
+    35
+   ],
+   "printed_pages": [
+    6,
+    7,
+    9,
+    12
+   ],
+   "review_status": "pdf_visual_checked",
+   "correction": "这些段落续接与版面或插图有关；保留篇章关系，未把行末截断直接认定为遗漏。"
+  },
+  {
+   "kind": "formula_confirmed",
+   "txt_line": 44,
+   "pdf_page": 29,
+   "printed_page": 6,
+   "review_status": "pdf_visual_checked",
+   "expression": "excitability ∝ 1 / threshold",
+   "correction": "公式与原页一致；同一刺激测量条件下阈值大小用于比较兴奋性。"
+  },
+  {
+   "kind": "ratio_confirmed",
+   "txt_line": 56,
+   "pdf_page": 30,
+   "printed_page": 7,
+   "review_status": "pdf_visual_checked",
+   "expression": "TBW ≈ 3/5 body mass; ICF ≈ 2/3 of TBW; ECF ≈ 1/3 of TBW"
+  },
+  {
+   "kind": "figure_review",
+   "figure": "1-3",
+   "txt_lines": [
+    70,
+    71,
+    72
+   ],
+   "pdf_page": 32,
+   "printed_page": 9,
+   "review_status": "pdf_visual_checked",
+   "correction": "核对感受器、传入通路、中枢、传出通路、效应器的顺序。"
+  },
+  {
+   "kind": "figure_review",
+   "figure": "1-4",
+   "txt_lines": [
+    83,
+    84,
+    85
+   ],
+   "pdf_page": 33,
+   "printed_page": 10,
+   "review_status": "pdf_visual_checked",
+   "correction": "核对设定参考信息、比较器、控制部分、受控部分、监测回路及输出向反馈通路的连接。"
+  },
+  {
+   "kind": "figure_review",
+   "figure": "1-5",
+   "txt_lines": [
+    90,
+    91,
+    92,
+    93
+   ],
+   "pdf_page": 34,
+   "printed_page": 11,
+   "review_status": "pdf_visual_checked",
+   "correction": "核对扰动输入、直接监测、控制部分和受控部分的连接。"
+  },
+  {
+   "kind": "figure_review",
+   "figure": "1-1",
+   "txt_lines": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "pdf_page": 25,
+   "printed_page": 2,
+   "review_status": "pdf_visual_checked",
+   "correction": "核对细胞、肺、循环、消化道和肾之间物质交换与外部环境的关系。"
+  },
+  {
+   "kind": "figure_review",
+   "figure": "1-2",
+   "txt_lines": [
+    31,
+    32,
+    33,
+    34
+   ],
+   "pdf_page": 28,
+   "printed_page": 5,
+   "review_status": "pdf_visual_checked",
+   "correction": "核对哈维与循环研究的历史插图；连接实验生理学历史条目。"
+  }
+ ],
+ "reviewed_physical_pages": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35
+ ],
+ "reviewed_printed_pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ]
+}

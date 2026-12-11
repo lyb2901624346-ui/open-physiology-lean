@@ -1,0 +1,324 @@
+{
+ "chapter": 12,
+ "corrections": [
+  {
+   "kind": "diagram_and_notation",
+   "txt_lines": [
+    5235,
+    5236,
+    5237,
+    5238,
+    5239
+   ],
+   "pdf_pages": [
+    406,
+    407
+   ],
+   "printed_pages": [
+    383,
+    384
+   ],
+   "issue": "图12-1/2的细胞位置、减数分裂及DNA标记无法仅据图题重建；图12-2的“N DNA”易与染色体倍性混淆。",
+   "restored_expression": "独立采用n=染色体组数、C=单倍组DNA量。复制后初级精母细胞2n4C，次级n2C，精子细胞n1C；一次完整I、II理想产4个精子细胞。",
+   "conditions": "假设正常同源分配，无丢失；不能计算实际生精量或推断人类核型。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    5240,
+    5241,
+    5242,
+    5323
+   ],
+   "pdf_pages": [
+    407,
+    416
+   ],
+   "printed_pages": [
+    384,
+    393
+   ],
+   "issue": "生精时长、附睾停留、精子活性及受精前获能为不同概念。",
+   "restored_expression": "区分睾丸形态分化、附睾成熟储存和受精相关获能；时长不进入规则。",
+   "conditions": "不将教材实验时长推广为避孕期限、受孕窗口、个人精子活性或生育评估。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_and_detached_symbols",
+   "txt_lines": [
+    5245,
+    5247,
+    5248,
+    5249,
+    5250,
+    5251,
+    5252,
+    5253,
+    5254,
+    5255
+   ],
+   "pdf_pages": [
+    408
+   ],
+   "printed_pages": [
+    385
+   ],
+   "issue": "图12-3的Δ⁵/Δ⁴位置标记在TXT断裂，内分泌与合成图邻接混排。",
+   "restored_expression": "胆固醇为共同前体；睾酮经5α还原酶形成DHT、经芳香化酶形成雌二醇，区分受体机制。",
+   "conditions": "不把合成图扩展成干预或药物生产方案；固定结合百分比不用于个体推算。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    5244,
+    5245,
+    5257,
+    5259,
+    5260,
+    5261,
+    5262,
+    5263,
+    5264,
+    5265
+   ],
+   "pdf_pages": [
+    406,
+    407,
+    408,
+    409
+   ],
+   "printed_pages": [
+    383,
+    384,
+    385,
+    386
+   ],
+   "issue": "图12-4的促性腺激素指向及支持细胞旁分泌/抑制素负反馈需要核对。",
+   "restored_expression": "FSH→支持细胞与生精支持，LH→间质细胞与睾酮；抑制素偏向FSH抑制，雄激素相关上游反馈。",
+   "conditions": "孤立生理作用，不给生育力、外源激素、药物或治疗建议。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_and_notation",
+   "txt_lines": [
+    5273,
+    5274,
+    5275,
+    5276,
+    5277,
+    5278,
+    5279
+   ],
+   "pdf_pages": [
+    409,
+    410,
+    411
+   ],
+   "printed_pages": [
+    386,
+    387,
+    388
+   ],
+   "issue": "图12-5多级卵泡结构与两次卵母细胞减数分裂停滞需区分；卵泡阶段不能与卵母细胞减数分裂阶段混用。",
+   "restored_expression": "初级卵母细胞停于减数I前期，复制后2n4C；次级卵母细胞n2C且停于减数II中期；完成II后卵核n1C。",
+   "conditions": "理想卵发生只计主要功能性产物，不假定极体全部继续分裂，不由卵泡数量/年龄推断个人生育结果。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    5282,
+    5283,
+    5284,
+    5285,
+    5286,
+    5290
+   ],
+   "pdf_pages": [
+    411,
+    412
+   ],
+   "printed_pages": [
+    388,
+    389
+   ],
+   "issue": "图12-6的两细胞、LH/FSH指向、Δ标记在正文连写/拆散。",
+   "restored_expression": "内膜细胞LH相关产雄激素前体，颗粒细胞FSH相关芳香化为雌激素；黄体化后结构及受体响应改变。",
+   "conditions": "典型卵泡双细胞模型，不把FSH和LH的细胞分工绝对化。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_and_scope",
+   "txt_lines": [
+    5294,
+    5295,
+    5296,
+    5297,
+    5298,
+    5299,
+    5300,
+    5304,
+    5305,
+    5306,
+    5307,
+    5308,
+    5309,
+    5310,
+    5311
+   ],
+   "pdf_pages": [
+    413,
+    414,
+    415
+   ],
+   "printed_pages": [
+    390,
+    391,
+    392
+   ],
+   "issue": "图12-7/8需还原反馈与周期相位、激素曲线、内膜变化；教材以典型周期作示意。",
+   "restored_expression": "早卵泡期与月经重叠、后续卵泡期与增生相联系、黄体期与分泌期相联系；排卵前特定持续雌激素反馈为正，其余常为负。",
+   "conditions": "不将图上日期、基础体温、激素峰时距用作安全期、个人排卵时间、备孕或诊断工具。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbols",
+   "txt_lines": [
+    5323,
+    5324,
+    5325,
+    5326,
+    5327,
+    5328,
+    5329,
+    5330,
+    5331
+   ],
+   "pdf_pages": [
+    416
+   ],
+   "printed_pages": [
+    393
+   ],
+   "issue": "Ca²⁺的价数与图12-9及原核叙述断行。",
+   "restored_expression": "恢复卵激活及钙信号、皮质颗粒、透明带修改、减数II完成及亲本染色体贡献；典型等倍性配子23+23=46。",
+   "conditions": "不将图示的原核融合当成瞬间完整机制；计数不作遗传诊断、性别或胚胎结局预测。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_relationship",
+   "txt_lines": [
+    5333,
+    5334,
+    5335,
+    5336,
+    5337,
+    5338,
+    5339,
+    5340,
+    5341
+   ],
+   "pdf_pages": [
+    416,
+    417
+   ],
+   "printed_pages": [
+    393,
+    394
+   ],
+   "issue": "图12-10/11中卵裂、胚泡、定位、黏附、侵入及内膜同步应按发育结构理解。",
+   "restored_expression": "胚胎发育及内膜准备均为教材必要条件，两者具备不等于充分；区分植入和胎盘建立。",
+   "conditions": "不编码具体移植日期、检查数值、操作时机或妊娠成功率。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_and_scope",
+   "txt_lines": [
+    5341,
+    5343,
+    5344,
+    5345,
+    5346,
+    5347,
+    5348,
+    5349,
+    5352,
+    5353,
+    5354,
+    5355
+   ],
+   "pdf_pages": [
+    417,
+    418,
+    419
+   ],
+   "printed_pages": [
+    394,
+    395,
+    396
+   ],
+   "issue": "图12-12激素坐标单位不同，母体适应变化为人群一般描述。",
+   "restored_expression": "hCG早期黄体支持、胎盘后续甾体输出、胎儿-胎盘单位；母胎循环之间选择性交换，血浆/红细胞增量相对差异。",
+   "conditions": "不由图推个体周数/指标、胎盘功能或妊娠诊断；不把总钙与离子钙、血压/代谢变化视作个人必然变化，不作能量摄入/体重预测。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "diagram_and_scope",
+   "txt_lines": [
+    5357,
+    5358,
+    5359,
+    5360,
+    5361,
+    5363,
+    5364,
+    5365
+   ],
+   "pdf_pages": [
+    419,
+    420
+   ],
+   "printed_pages": [
+    396,
+    397
+   ],
+   "issue": "图12-13分期及疑问号标明部分激素作用存在争议；人类与部分动物分娩启动机制并不完全相同。",
+   "restored_expression": "静息、激活、收缩、复原作为概念阶段；宫颈相关反馈与OT，功能性孕酮信号撤退及前列腺素相关调控。",
+   "conditions": "不采用单一激素或时间阈值预测分娩，不提供刺激、用药或生产操作。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    5369,
+    5376,
+    5377,
+    5382,
+    5383,
+    5389,
+    5391,
+    5392,
+    5393,
+    5394,
+    5395,
+    5396
+   ],
+   "pdf_pages": [
+    420,
+    421,
+    422
+   ],
+   "printed_pages": [
+    397,
+    398,
+    399
+   ],
+   "issue": "教材性成熟、性生理与避孕为生理概述，具体年龄、反应及旧式宽泛机制不应直接算法化为个人指导。",
+   "restored_expression": "脉冲HPG轴、自主/躯体神经反射及局部信号；避孕仅抽象划分影响排卵、配子接触或运输环节。",
+   "conditions": "不以年龄诊断青春期状态，不作性行为操作、性能、避孕有效率、个体选择或临床推荐。",
+   "review_status": "pdf_visual_checked"
+  }
+ ]
+}

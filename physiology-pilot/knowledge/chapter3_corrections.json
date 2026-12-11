@@ -1,0 +1,318 @@
+{
+ "chapter": 3,
+ "corrections": [
+  {
+   "kind": "detached_ion_charges",
+   "txt_lines": [
+    841,
+    843,
+    845,
+    847,
+    851
+   ],
+   "printed_pages": [
+    53
+   ],
+   "pdf_pages": [
+    76
+   ],
+   "issue": "表3-1的离子标记和数字被分行，须保留蛋白质例外单位。",
+   "restored_expression": "Na⁺, K⁺, Cl⁻, HCO₃⁻, Ca²⁺, Mg²⁺, HPO₄²⁻/H₂PO₄⁻；蛋白质 mEq/L，而非 mmol/L",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_cell_count_exponent",
+   "txt_lines": [
+    885,
+    886,
+    887,
+    888
+   ],
+   "printed_pages": [
+    56
+   ],
+   "pdf_pages": [
+    79
+   ],
+   "issue": "指数12脱离红细胞浓度。",
+   "restored_expression": "男性 (4.3–5.8)×10¹²/L；女性 (3.8–5.1)×10¹²/L",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_cell_count_exponent",
+   "txt_lines": [
+    927,
+    928
+   ],
+   "printed_pages": [
+    61
+   ],
+   "pdf_pages": [
+    84
+   ],
+   "issue": "指数9脱离白细胞总数。",
+   "restored_expression": "(3.5–9.5)×10⁹/L",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_cell_count_exponent",
+   "txt_lines": [
+    947,
+    948
+   ],
+   "printed_pages": [
+    63
+   ],
+   "pdf_pages": [
+    86
+   ],
+   "issue": "指数9脱离血小板数量。",
+   "restored_expression": "(100–300)×10⁹/L",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_volume_area_exponents",
+   "txt_lines": [
+    903,
+    904,
+    905,
+    906
+   ],
+   "printed_pages": [
+    58
+   ],
+   "pdf_pages": [
+    81
+   ],
+   "issue": "细胞体积与表面积的上标被挪到独立行。",
+   "restored_expression": "约90 μm³；约140 μm²；等体积球形约100 μm²",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "detached_production_exponent",
+   "txt_lines": [
+    912,
+    913
+   ],
+   "printed_pages": [
+    59
+   ],
+   "pdf_pages": [
+    82
+   ],
+   "issue": "每日红细胞生成量指数脱落。",
+   "restored_expression": "约2×10¹¹个/天",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    864,
+    865,
+    866,
+    867
+   ],
+   "printed_pages": [
+    54
+   ],
+   "pdf_pages": [
+    77
+   ],
+   "issue": "Na与Cl电荷标记脱离正文。",
+   "restored_expression": "Na⁺、Cl⁻",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    956,
+    959,
+    961,
+    995,
+    997,
+    1044,
+    1046,
+    1049,
+    1051,
+    1054
+   ],
+   "printed_pages": [
+    64,
+    68,
+    69,
+    70
+   ],
+   "pdf_pages": [
+    87,
+    91,
+    92,
+    93
+   ],
+   "issue": "Ca²⁺价标与文字分离，活化凝血因子后缀具有意义。",
+   "restored_expression": "Ca²⁺；IXa、VIIIa、VIIa、Xa、Va、IIa、XIIIa",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "coagulation_complex_reconstruction",
+   "txt_lines": [
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1049,
+    1050,
+    1051,
+    1052
+   ],
+   "printed_pages": [
+    69,
+    70
+   ],
+   "pdf_pages": [
+    92,
+    93
+   ],
+   "issue": "数字、字母及磷脂组装的并列关系须依原页重建。",
+   "restored_expression": "IXa–VIIIa–Ca²⁺–PL：X→Xa；TF–VIIa–Ca²⁺：X→Xa、IX→IXa；Xa–Va–Ca²⁺–PL：II→IIa",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "interleaved_figure_caption",
+   "txt_lines": [
+    1056,
+    1058,
+    1059,
+    1060,
+    1061,
+    1062,
+    1063,
+    1064,
+    1066,
+    1067,
+    1069,
+    1070,
+    1071
+   ],
+   "printed_pages": [
+    70
+   ],
+   "pdf_pages": [
+    93
+   ],
+   "issue": "图3-9说明插入正文，不能按行序直接理解。",
+   "restored_expression": "将图注与正文分离；保留凝血酶正反馈、膜磷脂外翻、凝血复合物三项关系。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "interleaved_figure_caption",
+   "txt_lines": [
+    1124,
+    1125
+   ],
+   "printed_pages": [
+    74,
+    75
+   ],
+   "pdf_pages": [
+    97,
+    98
+   ],
+   "issue": "图3-12糖基名称混入遗传/抗原段落。",
+   "restored_expression": "将图注糖基名称与正文分离；只保留经核对的ABH前体和修饰关系。",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "table_rows_recovered",
+   "txt_lines": [
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121
+   ],
+   "printed_pages": [
+    74
+   ],
+   "pdf_pages": [
+    97
+   ],
+   "issue": "表3-3列失去分隔。",
+   "restored_expression": "按血型分别恢复红细胞A/B抗原及预期抗A/B抗体对应关系。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_rows_recovered",
+   "txt_lines": [
+    1126,
+    1127,
+    1128,
+    1129
+   ],
+   "printed_pages": [
+    75
+   ],
+   "pdf_pages": [
+    98
+   ],
+   "issue": "表3-4基因型与表型连成单串。",
+   "restored_expression": "OO→O；AA/AO→A；BB/BO→B；AB→AB。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_rows_recovered",
+   "txt_lines": [
+    1131,
+    1132,
+    1133,
+    1134,
+    1135,
+    1136,
+    1137,
+    1138,
+    1139,
+    1140,
+    1141,
+    1142,
+    1143
+   ],
+   "printed_pages": [
+    75,
+    76
+   ],
+   "pdf_pages": [
+    98,
+    99
+   ],
+   "issue": "表3-5正反定型的六列反应符号紧挨，易误配。",
+   "restored_expression": "六列顺序为抗A、抗B、抗A/B、A型标准红细胞、B型标准红细胞、O型标准红细胞；普通四型模型使用其中五列，补充抗A/B试剂不纳入。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "duplicated_characters",
+   "txt_lines": [
+    1156,
+    1157,
+    1158,
+    1159,
+    1160,
+    1161,
+    1162,
+    1163,
+    1164,
+    1165
+   ],
+   "printed_pages": [
+    78
+   ],
+   "pdf_pages": [
+    101
+   ],
+   "issue": "章末思考题出现重复字符，不应作为正文派生规则。",
+   "restored_expression": "排除重复题干；正文知识和教学条目使用独立原创表述。",
+   "review_status": "txt_artifact_flagged"
+  }
+ ],
+ "note": "Corrections document evidence for this chapter rather than modifying the private original files. The 23 alignment flags are automated candidates, not a count of confirmed errors. Each correction has an independent review status."
+}

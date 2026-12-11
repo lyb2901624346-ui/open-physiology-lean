@@ -1,0 +1,572 @@
+{
+ "chapter": 5,
+ "corrections": [
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1914
+   ],
+   "printed_pages": [
+    139
+   ],
+   "pdf_pages": [
+    162
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "C=ΔV/ΔP",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-4",
+   "conditions": "Same segment; ΔP nonzero"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1915
+   ],
+   "printed_pages": [
+    140
+   ],
+   "pdf_pages": [
+    163
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "C_L=ΔV_lung/ΔP_transpulmonary",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-5",
+   "conditions": "Transpulmonary = alveolar - pleural"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1924
+   ],
+   "printed_pages": [
+    140
+   ],
+   "pdf_pages": [
+    163
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "specific compliance=C_L/FRC",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-6",
+   "conditions": "FRC at resting end-expiration, not TLC"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1931,
+    1934,
+    1935,
+    1939
+   ],
+   "printed_pages": [
+    141
+   ],
+   "pdf_pages": [
+    164
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "P=2T/r",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-7",
+   "conditions": "Single spherical liquid-gas interface; P N/m², T N/m, r m"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1949
+   ],
+   "printed_pages": [
+    142
+   ],
+   "pdf_pages": [
+    165
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "C_chw=ΔV_thorax/ΔP_trans_chest",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-8",
+   "conditions": "Pressure = pleural - external"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1950,
+    1951
+   ],
+   "printed_pages": [
+    142
+   ],
+   "pdf_pages": [
+    165
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "1/C_total=1/C_L+1/C_chw",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-9",
+   "conditions": "Local positive compliances in series"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1952
+   ],
+   "printed_pages": [
+    143
+   ],
+   "pdf_pages": [
+    166
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "Raw=ΔP/Q",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-10",
+   "conditions": "Magnitude, cmH₂O/(L/s)"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1973
+   ],
+   "printed_pages": [
+    145
+   ],
+   "pdf_pages": [
+    168
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "reserve%=(MVV-resting VE)/MVV*100",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-11",
+   "conditions": "Positive MVV, rest ≤ maximum"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    1999
+   ],
+   "printed_pages": [
+    147
+   ],
+   "pdf_pages": [
+    170
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "D ∝ (ΔP*T*A*S)/(d*sqrt(MW))",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-12",
+   "conditions": "Textbook proportionality; executable ratio fixes gas, T, solubility"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    2052
+   ],
+   "printed_pages": [
+    150
+   ],
+   "pdf_pages": [
+    173
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "D_L=V/abs(P_Amean-P_Cmean)",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-13",
+   "conditions": "Nonzero gradient; mean partial pressures; same test"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    2076
+   ],
+   "printed_pages": [
+    151
+   ],
+   "pdf_pages": [
+    174
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "Hb + O₂ ⇌ HbO₂",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-14",
+   "conditions": "Schematic binding, high lung PO₂ promotes oxygenation"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    2127,
+    2128,
+    2129
+   ],
+   "printed_pages": [
+    154
+   ],
+   "pdf_pages": [
+    177
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-15",
+   "conditions": "Reversible; CA catalyzes hydration/dehydration"
+  },
+  {
+   "kind": "missing_formula",
+   "txt_lines": [
+    2164,
+    2165,
+    2166
+   ],
+   "printed_pages": [
+    155
+   ],
+   "pdf_pages": [
+    178
+   ],
+   "issue": "Numbered equation reference without expression in TXT; PDF image restored.",
+   "restored_expression": "HbNH₂O₂ + H⁺ + CO₂ ⇌ HHbNHCOOH + O₂",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-16",
+   "conditions": "Textbook schematic coupling; tissue promotes right, lung left; not a reaction simulator"
+  },
+  {
+   "kind": "formula_verified",
+   "txt_lines": [
+    1912
+   ],
+   "printed_pages": [
+    139
+   ],
+   "pdf_pages": [
+    162
+   ],
+   "issue": "Formula exists in TXT; sign and condition checked from image.",
+   "restored_expression": "P_pleural=P_alveolar-P_recoil",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-1"
+  },
+  {
+   "kind": "formula_verified",
+   "txt_lines": [
+    1912
+   ],
+   "printed_pages": [
+    139
+   ],
+   "pdf_pages": [
+    162
+   ],
+   "issue": "Formula exists in TXT; sign and condition checked from image.",
+   "restored_expression": "P_pleural=P_atmosphere-P_recoil (no flow, open airway)",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-2"
+  },
+  {
+   "kind": "formula_verified",
+   "txt_lines": [
+    1912
+   ],
+   "printed_pages": [
+    139
+   ],
+   "pdf_pages": [
+    162
+   ],
+   "issue": "Formula exists in TXT; sign and condition checked from image.",
+   "restored_expression": "P_pleural=-P_recoil (atmosphere=0, no flow)",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "5-3"
+  },
+  {
+   "kind": "table_rows_recovered",
+   "txt_lines": [
+    1977,
+    1978,
+    1979,
+    1980,
+    1981
+   ],
+   "printed_pages": [
+    146
+   ],
+   "pdf_pages": [
+    169
+   ],
+   "issue": "表5-1列分隔消失。",
+   "restored_expression": "频率、TV、VE、VA分别定位；16/500→8000/5600，8/1000→8000/6800，32/250→8000/3200（同一教学VD=150 mL）。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_rows_recovered",
+   "txt_lines": [
+    2006,
+    2007,
+    2008,
+    2009
+   ],
+   "printed_pages": [
+    148
+   ],
+   "pdf_pages": [
+    171
+   ],
+   "issue": "表5-2分压及行列连写。",
+   "restored_expression": "按动脉、混合静脉、组织列区分PO₂/PCO₂；以mmHg为单位。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_dot_symbols",
+   "txt_lines": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034
+   ],
+   "printed_pages": [
+    149
+   ],
+   "pdf_pages": [
+    172
+   ],
+   "issue": "V̇A/Q̇的点号被提取成多个数字4。",
+   "restored_expression": "V̇A/Q̇表示每分钟有效肺泡通气和肺血流量之比，不是乘4。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_rows_recovered",
+   "txt_lines": [
+    2059,
+    2060,
+    2061,
+    2062,
+    2063,
+    2064,
+    2065,
+    2066
+   ],
+   "printed_pages": [
+    151
+   ],
+   "pdf_pages": [
+    174
+   ],
+   "issue": "表5-3物理溶解、化学结合、合计列压缩。",
+   "restored_expression": "保持O₂和CO₂两行、两侧血样及三类含量的对应，不把PO₂当氧含量。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "table_rows_recovered",
+   "txt_lines": [
+    2130,
+    2131,
+    2132,
+    2133,
+    2134,
+    2135,
+    2136,
+    2137,
+    2138,
+    2139,
+    2140,
+    2141,
+    2142
+   ],
+   "printed_pages": [
+    155
+   ],
+   "pdf_pages": [
+    178
+   ],
+   "issue": "表5-4各形式CO₂含量/比例与静动脉差列连写。",
+   "restored_expression": "分清含量比例与释放量比例；以HCO₃⁻为主要运输形式。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "numerical_example_inconsistency",
+   "txt_lines": [
+    2079,
+    2080,
+    2081,
+    2082,
+    2093
+   ],
+   "printed_pages": [
+    152,
+    153
+   ],
+   "pdf_pages": [
+    175,
+    176
+   ],
+   "issue": "教材段落给出20.1 mL/dL容量、19.4/14.4 mL/dL结合量及97.5%/75%饱和度；在同一容量前提下无法完全互推。表5-3给出不同示例条件。",
+   "restored_expression": "保留定义与近似系数1.34 mL/g。按同一名义容量，20.1×0.975=19.5975、20.1×0.75=15.075 mL/dL。不能自动修订教材或把不同示例混合。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "interleaved_figure_caption",
+   "txt_lines": [
+    1932,
+    1933,
+    1934,
+    1935,
+    1936,
+    1937,
+    1938,
+    1939
+   ],
+   "printed_pages": [
+    141
+   ],
+   "pdf_pages": [
+    164
+   ],
+   "issue": "图5-5注释混入Laplace公式单位段落。",
+   "restored_expression": "P单位N/m²，T N/m，r m；将图注与公式物理关系分开。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    2071,
+    2073,
+    2077,
+    2096,
+    2098,
+    2100,
+    2102,
+    2104,
+    2107,
+    2111,
+    2118
+   ],
+   "printed_pages": [
+    151,
+    152,
+    153,
+    154
+   ],
+   "pdf_pages": [
+    174,
+    175,
+    176,
+    177
+   ],
+   "issue": "Hb血红素价态及H⁺等上标分离。",
+   "restored_expression": "氧合保持Fe²⁺，Fe³⁺为高铁Hb；波尔效应关注H⁺。",
+   "review_status": "pdf_text_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    2123,
+    2126,
+    2128,
+    2140,
+    2143,
+    2145,
+    2147,
+    2149,
+    2151,
+    2153,
+    2155,
+    2157,
+    2159,
+    2163,
+    2165,
+    2167,
+    2176
+   ],
+   "printed_pages": [
+    154,
+    155,
+    156
+   ],
+   "pdf_pages": [
+    177,
+    178,
+    179
+   ],
+   "issue": "CO₂运输中HCO₃⁻、H⁺、Cl⁻等丢上标。",
+   "restored_expression": "还原碳酸氢盐平衡、氯转移的正确离子与方向。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    2198,
+    2200,
+    2203,
+    2205,
+    2209,
+    2211,
+    2213,
+    2215,
+    2217,
+    2219,
+    2226,
+    2228,
+    2230,
+    2232,
+    2235,
+    2237,
+    2239,
+    2245,
+    2247,
+    2249,
+    2251,
+    2253,
+    2255,
+    2257
+   ],
+   "printed_pages": [
+    158,
+    159,
+    160,
+    161
+   ],
+   "pdf_pages": [
+    181,
+    182,
+    183,
+    184
+   ],
+   "issue": "化学感受器段落离子电荷分离与图注串行。",
+   "restored_expression": "H⁺为主要中枢局部刺激；CO₂间接影响局部H⁺；外周感受低PO₂等。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "duplicated_characters",
+   "txt_lines": [
+    2295,
+    2296,
+    2297,
+    2298,
+    2299,
+    2300,
+    2301,
+    2302,
+    2303,
+    2304,
+    2305
+   ],
+   "printed_pages": [
+    164
+   ],
+   "pdf_pages": [
+    187
+   ],
+   "issue": "思考题重复字符，夹杂病例。",
+   "restored_expression": "排除提取噪声；不复制原题或把病例转为诊疗决策。",
+   "review_status": "txt_artifact_flagged"
+  }
+ ],
+ "note": "13 missing formulas (5-4–5-16), 3 present verified. Numerical example discrepancy is an explicit source note, not a confirmed typographic mistake. Original files remain private and unchanged."
+}

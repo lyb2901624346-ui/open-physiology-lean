@@ -1,0 +1,141 @@
+{
+ "chapter": 2,
+ "corrections": [
+  {
+   "kind": "missing_formula",
+   "equation_number": "2-1",
+   "txt_line": 433,
+   "pdf_page": 53,
+   "printed_page": 30,
+   "restored_expression": "E_X = (R*T)/(z*F) * ln(C_out/C_in)",
+   "unit": "V",
+   "conditions": "general Nernst equation; concentrations positive, z nonzero, T in K",
+   "issue": "TXT contains equation reference but not its mathematical expression",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "2-2",
+   "txt_line": 433,
+   "pdf_page": 53,
+   "printed_page": 30,
+   "restored_expression": "E_X ≈ 61.5 * log10(C_out/C_in)",
+   "unit": "mV",
+   "conditions": "+1 ion at 37°C; divide by z for other ion valences as derived from 2-1",
+   "issue": "TXT contains equation reference but not its mathematical expression",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "2-3",
+   "txt_line": 458,
+   "pdf_page": 54,
+   "printed_page": 31,
+   "restored_expression": "V_m = 61.5 * log10((P_K*K_out + P_Na*Na_out)/(P_K*K_in + P_Na*Na_in))",
+   "unit": "mV",
+   "conditions": "two monovalent cations at 37°C; permeabilities nonnegative, at least one positive",
+   "issue": "TXT contains equation reference but not its mathematical expression",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "2-4",
+   "txt_line": 520,
+   "pdf_page": 56,
+   "printed_page": 33,
+   "restored_expression": "G_X = I_X/(V_m - E_X)",
+   "unit": "S",
+   "conditions": "rearranged to I_X = G_X*(V_m-E_X); do not divide by zero; nS*mV=pA",
+   "issue": "TXT contains equation reference but not its mathematical expression",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "2-5",
+   "txt_line": 568,
+   "pdf_page": 59,
+   "printed_page": 36,
+   "restored_expression": "I_X = N*P_o*i_X",
+   "unit": "current",
+   "conditions": "P_o is probability from 0 to 1",
+   "issue": "TXT contains equation reference but not its mathematical expression",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "2-6",
+   "txt_line": 625,
+   "pdf_page": 63,
+   "printed_page": 40,
+   "restored_expression": "C = Q/V",
+   "unit": "F",
+   "conditions": "rearranged to Q=C*V; pF*mV=fC",
+   "issue": "TXT contains equation reference but not its mathematical expression",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "interleaved_qr_label",
+   "txt_line": 496,
+   "pdf_page": 55,
+   "printed_page": 32,
+   "txt_fragment": "动作电动画位",
+   "corrected_fragment": "动作电位",
+   "review_status": "pdf_visual_checked",
+   "issue": "QR-related label 动画 intruded into the running text"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    190,
+    192,
+    194,
+    196,
+    198,
+    200,
+    202,
+    204,
+    206
+   ],
+   "pdf_page": 42,
+   "printed_page": 19,
+   "corrected_model": "3 Na⁺ out, 2 K⁺ in per completed ATP-consuming cycle",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_subscript",
+   "txt_line": 338,
+   "pdf_page": 48,
+   "printed_page": 25,
+   "corrected_model": "G_s activates AC; G_i inhibits AC in AC-cAMP pathway",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_charge_symbols",
+   "txt_lines": [
+    706,
+    708,
+    725,
+    729,
+    731,
+    733,
+    807,
+    809
+   ],
+   "pdf_pages": [
+    68,
+    70,
+    74,
+    75
+   ],
+   "printed_pages": [
+    45,
+    47,
+    51,
+    52
+   ],
+   "corrected_model": "Ca²⁺ participates in TnC and CaM/MLCK pathways",
+   "review_status": "pdf_visual_checked"
+  }
+ ],
+ "note": "Corrected knowledge entries retain the unchanged original TXT hash. Remaining symbol-fragment candidates require review when used."
+}

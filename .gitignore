@@ -1,0 +1,11 @@
+# 教材原件绝不入库
+*.pdf
+*.txt
+*.docx
+*.doc
+private/
+audit/
+target/
+.lake/
+*.olean
+.DS_Store

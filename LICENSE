@@ -1,0 +1,15 @@
+本仓库采用双轨授权：
+
+1. 代码与形式化证明
+   proofs/ engine/ tools/ 目录下的全部文件
+   采用 Apache License 2.0
+   https://www.apache.org/licenses/LICENSE-2.0
+
+2. 知识库数据与文档
+   knowledge/ 目录、README 及全部 Markdown 文档
+   采用 CC BY-NC-SA 4.0
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+知识库数据仅限个人学习与非商业教育用途。
+禁止商业打包销售。
+二次修改需以相同协议共享。

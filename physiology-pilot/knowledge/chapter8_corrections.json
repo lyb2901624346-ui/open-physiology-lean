@@ -1,0 +1,728 @@
+{
+ "chapter": 8,
+ "corrections": [
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-2",
+   "txt_lines": [
+    3502
+   ],
+   "printed_pages": [
+    236
+   ],
+   "pdf_pages": [
+    259
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "U_X×V=P_X×C_X",
+   "conditions": "Matching concentration/time bases.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-3",
+   "txt_lines": [
+    3502
+   ],
+   "printed_pages": [
+    236
+   ],
+   "pdf_pages": [
+    259
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "C_X=(U_X×V)/P_X",
+   "conditions": "P_X>0; concentration units match.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-4",
+   "txt_lines": [
+    3508
+   ],
+   "printed_pages": [
+    236
+   ],
+   "pdf_pages": [
+    259
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "U_X×V=GFR×P_X−R_X+S_X",
+   "conditions": "Freely filtered solute; steady mass balance; consistent mass/time units.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-5",
+   "txt_lines": [
+    3509
+   ],
+   "printed_pages": [
+    236
+   ],
+   "pdf_pages": [
+    259
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "U_X×V=GFR×P_X",
+   "conditions": "Free filtration and no tubular net transport.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-6",
+   "txt_lines": [
+    3510
+   ],
+   "printed_pages": [
+    236
+   ],
+   "pdf_pages": [
+    259
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "U_In×V=GFR×P_In",
+   "conditions": "Inulin ideal marker assumptions.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-7",
+   "txt_lines": [
+    3511
+   ],
+   "printed_pages": [
+    237
+   ],
+   "pdf_pages": [
+    260
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "GFR=(U_In×V)/P_In",
+   "conditions": "P_In>0, steady ideal inulin handling.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-8",
+   "txt_lines": [
+    3511
+   ],
+   "printed_pages": [
+    237
+   ],
+   "pdf_pages": [
+    260
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "C_cr=[U_cr(mg/L)×urine_volume(L/24h)]/P_cr(mg/L)",
+   "conditions": "Printed result L/24h; conversion to mL/min divides by 1440 min and multiplies by 1000 mL/L. Creatinine only approximate GFR.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-9",
+   "txt_lines": [
+    3513
+   ],
+   "printed_pages": [
+    237
+   ],
+   "pdf_pages": [
+    260
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "U_X×V=RPF×P_X",
+   "conditions": "Complete extraction limit; PAH incomplete extraction needs correction.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-10",
+   "txt_lines": [
+    3520
+   ],
+   "printed_pages": [
+    238
+   ],
+   "pdf_pages": [
+    261
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "C_osm=(U_osm×V)/P_osm",
+   "conditions": "Same osmolality unit/scale; P_osm>0.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-11",
+   "txt_lines": [
+    3521
+   ],
+   "printed_pages": [
+    238
+   ],
+   "pdf_pages": [
+    261
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "V=C_osm+C_H2O",
+   "conditions": "Same rate unit; C_H2O signed.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "missing_formula",
+   "equation_number": "8-12",
+   "txt_lines": [
+    3521,
+    3523
+   ],
+   "printed_pages": [
+    238
+   ],
+   "pdf_pages": [
+    261
+   ],
+   "issue": "TXT保留式号，数学表达式在数字化时缺失。",
+   "restored_expression": "C_H2O=V−C_osm=(1−U_osm/P_osm)×V",
+   "conditions": "Positive urine flow for strict signs; zero flow gives zero.",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "formula_checked",
+   "txt_lines": [
+    3031,
+    3032
+   ],
+   "printed_pages": [
+    218
+   ],
+   "pdf_pages": [
+    241
+   ],
+   "issue": "有效滤过压公式保留但需要确定四项的符号和单位。",
+   "restored_expression": "EFP=(P_GC+π_BS)−(π_GC+P_BS); 45+0−25−10=10 mmHg。",
+   "conditions": "局部有效压，非平均GFR。",
+   "review_status": "pdf_visual_checked",
+   "equation_number": "8-1"
+  },
+  {
+   "kind": "unit_restoration",
+   "txt_lines": [
+    3022,
+    3024,
+    3026
+   ],
+   "printed_pages": [
+    218
+   ],
+   "pdf_pages": [
+    241
+   ],
+   "issue": "体表面积²从正文分离。",
+   "restored_expression": "1.73 m²；125 mL/min×1440 min=180 L。",
+   "conditions": "教材参考示例，不用于个体肾功能判断。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    2974,
+    2975,
+    2976,
+    2977,
+    2980
+   ],
+   "printed_pages": [
+    214,
+    215
+   ],
+   "pdf_pages": [
+    237,
+    238
+   ],
+   "issue": "球旁器结构及血管-小管邻接关系由图题无法恢复。",
+   "restored_expression": "颗粒细胞、致密斑、球外系膜细胞；分别对应肾素/NaCl感受/局部协调。",
+   "conditions": "不重制原版图。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    2979,
+    2985,
+    2987,
+    2989
+   ],
+   "printed_pages": [
+    215,
+    216
+   ],
+   "pdf_pages": [
+    238,
+    239
+   ],
+   "issue": "滤过膜结构与分子大小/电荷图分离。",
+   "restored_expression": "内皮—基膜—足细胞裂孔膜；大小/电荷共同影响选择性。",
+   "conditions": "不把示意分子半径变成普遍硬阈值。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    3008,
+    3010
+   ],
+   "printed_pages": [
+    217
+   ],
+   "pdf_pages": [
+    240
+   ],
+   "issue": "钙离子价态脱落。",
+   "restored_expression": "Ca²⁺内流参与肌源性收缩；管球反馈感受NaCl。",
+   "conditions": "仅适用自身调节的简化情境。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    3059,
+    3061,
+    3063,
+    3065
+   ],
+   "printed_pages": [
+    220
+   ],
+   "pdf_pages": [
+    243
+   ],
+   "issue": "钠、氯离子符号与重吸收百分比混杂。",
+   "restored_expression": "Na⁺、Cl⁻与水，各段代表性重吸收比例。",
+   "conditions": "百分比为近似，不能强制各项总和为100。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    3069,
+    3079,
+    3081,
+    3089,
+    3091,
+    3095,
+    3097,
+    3099,
+    3101,
+    3103,
+    3105,
+    3107
+   ],
+   "printed_pages": [
+    221
+   ],
+   "pdf_pages": [
+    244
+   ],
+   "issue": "近端小管图8-8转运方向缺失，离子符号错位。",
+   "restored_expression": "Na⁺/H⁺逆向、Na⁺营养物质同向、Cl⁻旁细胞、AQP1透水。",
+   "conditions": "跨膜方向需区分顶端与基底侧。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    3115,
+    3121,
+    3123,
+    3125,
+    3127,
+    3129,
+    3131
+   ],
+   "printed_pages": [
+    222
+   ],
+   "pdf_pages": [
+    245
+   ],
+   "issue": "NKCC2的上下标与符号脱落。",
+   "restored_expression": "1 Na⁺ : 1 K⁺ : 2 Cl⁻；净电荷0。",
+   "conditions": "单次事件，不是整段净钾转运。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    3140,
+    3142,
+    3143,
+    3145,
+    3147,
+    3149,
+    3151,
+    3156,
+    3162,
+    3163
+   ],
+   "printed_pages": [
+    222,
+    223
+   ],
+   "pdf_pages": [
+    245,
+    246
+   ],
+   "issue": "图8-10的主细胞、A型闰细胞、内外髓集合管通路丢失。",
+   "restored_expression": "NCC、ENaC、ROMK、AQP2/3/4、UT-A1/3位置及方向。",
+   "conditions": "避免把A型闰细胞行为泛化到全部闰细胞。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    3167,
+    3169,
+    3171,
+    3173,
+    3181,
+    3187,
+    3189
+   ],
+   "printed_pages": [
+    223,
+    224
+   ],
+   "pdf_pages": [
+    246,
+    247
+   ],
+   "issue": "碳酸氢盐回收图及离子电荷分离。",
+   "restored_expression": "H⁺与HCO₃⁻形成CO₂和H₂O；CO₂入胞后重建HCO₃⁻，经基底侧转运。",
+   "conditions": "回收滤过碱与生成新碱不同。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    3196,
+    3198,
+    3200,
+    3202,
+    3204
+   ],
+   "printed_pages": [
+    224
+   ],
+   "pdf_pages": [
+    247
+   ],
+   "issue": "磷酸根、铵与质子泵上下标脱落。",
+   "restored_expression": "HPO₄²⁻+H⁺→H₂PO₄⁻；NH₃+H⁺→NH₄⁺；H⁺-ATP酶。",
+   "conditions": "只做化学反应和转运教学。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    3212,
+    3214,
+    3216,
+    3218,
+    3222,
+    3224,
+    3228,
+    3230,
+    3231,
+    3232
+   ],
+   "printed_pages": [
+    224
+   ],
+   "pdf_pages": [
+    247
+   ],
+   "issue": "图8-12及谷氨酰胺代谢离子计量被切断。",
+   "restored_expression": "理想每1谷氨酰胺→2 NH₄⁺与2 HCO₃⁻。",
+   "conditions": "不推断实际全部NH₄⁺排出或个体净排酸。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    3250,
+    3254,
+    3256,
+    3258,
+    3260,
+    3262,
+    3264,
+    3268,
+    3270
+   ],
+   "printed_pages": [
+    224,
+    225
+   ],
+   "pdf_pages": [
+    247,
+    248
+   ],
+   "issue": "钾和钠跨膜电荷符号分离。",
+   "restored_expression": "Na⁺/K⁺泵、K⁺向管腔分泌及腔负电位。",
+   "conditions": "单因素趋势。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    3274,
+    3276,
+    3278,
+    3280
+   ],
+   "printed_pages": [
+    225
+   ],
+   "pdf_pages": [
+    248
+   ],
+   "issue": "教材简述泌H与泌K竞争，不足以预测所有酸碱状态下血钾。",
+   "restored_expression": "不编码酸碱状态到血钾的无条件单向规则。",
+   "conditions": "酸碱与钾调节涉及多变量和不同原因。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "unit_distinction",
+   "txt_lines": [
+    3282,
+    3284,
+    3285
+   ],
+   "printed_pages": [
+    225
+   ],
+   "pdf_pages": [
+    248
+   ],
+   "issue": "肾糖阈浓度与最大转运率在长行中相邻，容易混淆。",
+   "restored_expression": "阈值 mg/100 mL 与Tm mg/min为不同量；SGLT2早段、SGLT1晚段。",
+   "conditions": "硬饱和模型显式排除splay，不替代阈值。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    3289,
+    3291,
+    3295,
+    3297,
+    3299
+   ],
+   "printed_pages": [
+    225
+   ],
+   "pdf_pages": [
+    248
+   ],
+   "issue": "钙离子价态和表观百分比错位。",
+   "restored_expression": "Ca²⁺参与滤过、溶剂拖曳和节段性回收。",
+   "conditions": "结合钙与自由滤过钙区分。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "collapsed_table",
+   "txt_lines": [
+    3344,
+    3347,
+    3352,
+    3356,
+    3360,
+    3363,
+    3364,
+    3366
+   ],
+   "printed_pages": [
+    228
+   ],
+   "pdf_pages": [
+    251
+   ],
+   "issue": "表8-1多个列粘接，水、Na⁺、尿素与功能混淆。",
+   "restored_expression": "按段恢复水通透、盐转运、尿素通路及功能；集合管需区分髓质区域。",
+   "conditions": "表中代表性功能，不是精确通透系数。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    3331,
+    3336,
+    3338,
+    3340,
+    3342,
+    3343,
+    3370,
+    3371,
+    3372
+   ],
+   "printed_pages": [
+    227,
+    228,
+    229
+   ],
+   "pdf_pages": [
+    250,
+    251,
+    252
+   ],
+   "issue": "逆流机制的图文关系及单位需复核。",
+   "restored_expression": "髓袢建立、直小血管交换维持、尿素再循环支持，集合管利用梯度。",
+   "conditions": "不把渗透浓度示意作为定量模拟。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    3402,
+    3403,
+    3404
+   ],
+   "printed_pages": [
+    231
+   ],
+   "pdf_pages": [
+    254
+   ],
+   "issue": "图8-15的V2及水通道膜位点难从TXT恢复。",
+   "restored_expression": "V2基底侧→Gs/AC/cAMP/PKA→AQP2顶端膜；AQP3/4基底侧。",
+   "conditions": "短期转位与长期表达区分。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    3406,
+    3407,
+    3408,
+    3409,
+    3410
+   ],
+   "printed_pages": [
+    232
+   ],
+   "pdf_pages": [
+    255
+   ],
+   "issue": "图8-16图题插入循环血量段。",
+   "restored_expression": "水利尿为ADH调节的生理示意；容量感受器与渗透刺激分别调节ADH。",
+   "conditions": "不提供饮水负荷试验操作。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    3422,
+    3424,
+    3426,
+    3428,
+    3430,
+    3432,
+    3433
+   ],
+   "printed_pages": [
+    233
+   ],
+   "pdf_pages": [
+    256
+   ],
+   "issue": "醛固酮转运图离子符号上下标分离。",
+   "restored_expression": "ENaC顶端钠进入、基底Na⁺/K⁺泵及钾分泌。",
+   "conditions": "水回收依赖集合管水通透条件。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    3487,
+    3489,
+    3491,
+    3493,
+    3495,
+    3497,
+    3499
+   ],
+   "printed_pages": [
+    235
+   ],
+   "pdf_pages": [
+    258
+   ],
+   "issue": "酸碱调节段H⁺、HCO₃⁻、NH₃、NH₄⁺符号漂移。",
+   "restored_expression": "净排酸与碳酸氢盐回收相关，但非同一概念。",
+   "conditions": "不提供酸碱治疗。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "unit_restoration",
+   "txt_lines": [
+    3513
+   ],
+   "printed_pages": [
+    237
+   ],
+   "pdf_pages": [
+    260
+   ],
+   "issue": "PAH、滤过分数及血流量计算与文本长行合并。",
+   "restored_expression": "594/0.90=660 mL/min；125/660≈18.94%；660/(1−0.45)=1200 mL/min。",
+   "conditions": "提取率及Hct为给定条件。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "symbol_restoration",
+   "txt_lines": [
+    3517,
+    3519,
+    3523,
+    3525,
+    3527,
+    3529
+   ],
+   "printed_pages": [
+    238
+   ],
+   "pdf_pages": [
+    261
+   ],
+   "issue": "C_H2O与T_C_H2O中的数字及下标脱落。",
+   "restored_expression": "C_H₂O为有符号无溶质水清除；负值的相反数表示理论水重吸收。",
+   "conditions": "V>0才有高低渗的严格正负结论。",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    3537,
+    3538,
+    3540,
+    3541
+   ],
+   "printed_pages": [
+    239,
+    240
+   ],
+   "pdf_pages": [
+    262,
+    263
+   ],
+   "issue": "图8-19和8-20的神经路径及反馈箭头不完整。",
+   "restored_expression": "盆神经、副交感；腹下神经、交感；阴部神经、躯体；尿道感觉正反馈。",
+   "conditions": "不用图示的容量压力代表实际患者阈值。",
+   "review_status": "pdf_visual_checked"
+  }
+ ],
+ "note": "11个缺失编号公式、保留的8-1复核，以及关键转运图、表、单位及上下标复核。170条符号碎片候选仅为启发式检测。"
+}

@@ -1,0 +1,342 @@
+{
+ "chapter": 6,
+ "corrections": [
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2320,
+    2321,
+    2322,
+    2323,
+    2324,
+    2326,
+    2327,
+    2328,
+    2329,
+    2330,
+    2331,
+    2332,
+    2333
+   ],
+   "printed_pages": [
+    166
+   ],
+   "pdf_pages": [
+    189
+   ],
+   "issue": "钙、氯、钾离子价态脱离正文",
+   "restored_expression": "Ca²⁺，Cl⁻，K⁺；区分慢波和动作电位",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "collapsed_table",
+   "txt_lines": [
+    2347,
+    2348,
+    2352,
+    2353,
+    2354,
+    2355,
+    2358
+   ],
+   "printed_pages": [
+    168
+   ],
+   "pdf_pages": [
+    191
+   ],
+   "issue": "表6-1单元格合并为无分隔文本",
+   "restored_expression": "G→胃泌素；I→CCK；K→GIP；Mo→胃动素；S→促胰液素",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "collapsed_table",
+   "txt_lines": [
+    2361,
+    2362,
+    2363,
+    2364,
+    2365,
+    2366,
+    2367,
+    2368,
+    2369,
+    2370,
+    2371,
+    2372
+   ],
+   "printed_pages": [
+    168
+   ],
+   "pdf_pages": [
+    191
+   ],
+   "issue": "表6-2刺激因素与效应错位风险，负号漂移",
+   "restored_expression": "分列恢复5种激素刺激和作用；HCO₃⁻为促胰液素相关分泌成分",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2389,
+    2390,
+    2391
+   ],
+   "printed_pages": [
+    169
+   ],
+   "pdf_pages": [
+    192
+   ],
+   "issue": "唾液分泌相关钙价态脱离",
+   "restored_expression": "Ca²⁺参与副交感促分泌信号",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2420,
+    2423,
+    2425,
+    2427,
+    2429,
+    2431,
+    2433,
+    2435,
+    2437,
+    2439
+   ],
+   "printed_pages": [
+    172
+   ],
+   "pdf_pages": [
+    195
+   ],
+   "issue": "胃酸形成段离子上下标错位，图中转运方向需核对",
+   "restored_expression": "H⁺/K⁺泵顶端交换1:1；Cl⁻/HCO₃⁻交换位于基底膜",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2440,
+    2442,
+    2443
+   ],
+   "printed_pages": [
+    172
+   ],
+   "pdf_pages": [
+    195
+   ],
+   "issue": "餐后碱潮符号错位",
+   "restored_expression": "HCO₃⁻排向血侧",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2449,
+    2451,
+    2453,
+    2457
+   ],
+   "printed_pages": [
+    173
+   ],
+   "pdf_pages": [
+    196
+   ],
+   "issue": "黏液屏障酸、碱离子上下标分离",
+   "restored_expression": "HCO₃⁻在黏液层中缓冲H⁺",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    2475,
+    2476,
+    2477,
+    2478,
+    2479,
+    2480,
+    2481
+   ],
+   "printed_pages": [
+    176
+   ],
+   "pdf_pages": [
+    199
+   ],
+   "issue": "TXT图6-8、6-9只有图题，受体及方向关系难以复原",
+   "restored_expression": "ACh→M3；胃泌素→CCKB；组胺→H2；GRP→G细胞；H2→Gs/AC/cAMP/PKA",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    2498,
+    2499,
+    2500,
+    2501
+   ],
+   "printed_pages": [
+    179
+   ],
+   "pdf_pages": [
+    202
+   ],
+   "issue": "MMC图6-11正文与图题交错",
+   "restored_expression": "Ⅰ静息、Ⅱ不规则、Ⅲ规则高幅、Ⅳ过渡；原图不显示Ⅳ",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2510,
+    2511,
+    2512,
+    2513
+   ],
+   "printed_pages": [
+    180
+   ],
+   "pdf_pages": [
+    203
+   ],
+   "issue": "导管碳酸氢盐分离负号",
+   "restored_expression": "HCO₃⁻；胰导管液的碱性成分",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2530,
+    2532,
+    2533
+   ],
+   "printed_pages": [
+    181
+   ],
+   "pdf_pages": [
+    204
+   ],
+   "issue": "第二信使离子标记失位",
+   "restored_expression": "促胰液素偏cAMP；CCK偏Ca²⁺依赖通路",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    2547,
+    2548
+   ],
+   "printed_pages": [
+    182
+   ],
+   "pdf_pages": [
+    205
+   ],
+   "issue": "胆盐循环图与文字分离",
+   "restored_expression": "小肠→回肠吸收→门静脉→肝",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2666,
+    2667,
+    2668,
+    2669,
+    2670,
+    2671
+   ],
+   "printed_pages": [
+    190
+   ],
+   "pdf_pages": [
+    213
+   ],
+   "issue": "铁价态与H⁺碎片错位",
+   "restored_expression": "DMT1、FPN1转运Fe²⁺；铁蛋白暂储Fe³⁺",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2687,
+    2688,
+    2689,
+    2690,
+    2691,
+    2692,
+    2693,
+    2694,
+    2695,
+    2696
+   ],
+   "printed_pages": [
+    190
+   ],
+   "pdf_pages": [
+    213
+   ],
+   "issue": "Ca²⁺及Na⁺-Ca²⁺交换符号脱离",
+   "restored_expression": "顶端钙通道→calbindin→基底侧钙泵/Na⁺-Ca²⁺交换",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "detached_ion_symbol",
+   "txt_lines": [
+    2701,
+    2702,
+    2703,
+    2704,
+    2705,
+    2706
+   ],
+   "printed_pages": [
+    191
+   ],
+   "pdf_pages": [
+    214
+   ],
+   "issue": "SGLT1耦联Na⁺上下标游离",
+   "restored_expression": "2 Na⁺:1葡萄糖或半乳糖；GLUT2向血侧易化扩散",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "figure_recovery",
+   "txt_lines": [
+    2719,
+    2720,
+    2721
+   ],
+   "printed_pages": [
+    192
+   ],
+   "pdf_pages": [
+    215
+   ],
+   "issue": "B12下标及图6-18结合蛋白路径在TXT中不完整",
+   "restored_expression": "胃释放并先结合R蛋白→小肠胰酶释放→内因子结合→回肠受体",
+   "review_status": "pdf_visual_checked"
+  },
+  {
+   "kind": "scope_limitation",
+   "txt_lines": [
+    2520
+   ],
+   "printed_pages": [
+    180
+   ],
+   "pdf_pages": [
+    203
+   ],
+   "issue": "教材将核酸酶与其他胰酶合并描述为酶原；不将该概括推广成通用核酸酶激活规律。",
+   "restored_expression": "仅将教材明确支持的蛋白水解酶原纳入活化模型。",
+   "review_status": "pdf_text_aligned"
+  }
+ ],
+ "note": "记录关键离子、跨列与图示路径复原，及模型范围限制。78条符号碎片候选是启发式，不等于78个确定错误。"
+}

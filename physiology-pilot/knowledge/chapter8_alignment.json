@@ -1,0 +1,5829 @@
+{
+ "pdf_pages": [
+  236,
+  264
+ ],
+ "printed_pages": [
+  213,
+  241
+ ],
+ "source_line_range": [
+  2957,
+  3555
+ ],
+ "possible_detached_symbol_lines": [
+  3009,
+  3015,
+  3046,
+  3051,
+  3053,
+  3056,
+  3058,
+  3060,
+  3062,
+  3064,
+  3066,
+  3068,
+  3070,
+  3072,
+  3074,
+  3076,
+  3078,
+  3080,
+  3082,
+  3088,
+  3090,
+  3092,
+  3094,
+  3096,
+  3098,
+  3100,
+  3102,
+  3104,
+  3106,
+  3108,
+  3110,
+  3112,
+  3114,
+  3117,
+  3120,
+  3122,
+  3124,
+  3126,
+  3128,
+  3130,
+  3132,
+  3135,
+  3137,
+  3139,
+  3141,
+  3144,
+  3146,
+  3148,
+  3150,
+  3152,
+  3154,
+  3157,
+  3160,
+  3164,
+  3166,
+  3168,
+  3170,
+  3172,
+  3174,
+  3176,
+  3178,
+  3180,
+  3182,
+  3184,
+  3186,
+  3188,
+  3190,
+  3192,
+  3195,
+  3197,
+  3199,
+  3201,
+  3203,
+  3206,
+  3208,
+  3210,
+  3213,
+  3215,
+  3217,
+  3219,
+  3221,
+  3223,
+  3225,
+  3227,
+  3229,
+  3235,
+  3237,
+  3239,
+  3241,
+  3243,
+  3245,
+  3247,
+  3249,
+  3251,
+  3253,
+  3255,
+  3257,
+  3259,
+  3261,
+  3263,
+  3265,
+  3267,
+  3269,
+  3271,
+  3273,
+  3275,
+  3277,
+  3279,
+  3283,
+  3285,
+  3288,
+  3290,
+  3292,
+  3294,
+  3296,
+  3298,
+  3300,
+  3312,
+  3314,
+  3316,
+  3319,
+  3321,
+  3323,
+  3325,
+  3337,
+  3341,
+  3345,
+  3355,
+  3359,
+  3367,
+  3369,
+  3371,
+  3380,
+  3382,
+  3384,
+  3391,
+  3398,
+  3405,
+  3419,
+  3421,
+  3423,
+  3425,
+  3427,
+  3429,
+  3431,
+  3437,
+  3443,
+  3445,
+  3454,
+  3456,
+  3458,
+  3460,
+  3462,
+  3464,
+  3466,
+  3468,
+  3470,
+  3472,
+  3474,
+  3476,
+  3478,
+  3480,
+  3482,
+  3486,
+  3488,
+  3490,
+  3492,
+  3494,
+  3496,
+  3498
+ ],
+ "records": [
+  {
+   "txt_line": 2957,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2958,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2959,
+   "anchor_count": 41,
+   "candidate_pages": [
+    {
+     "pdf_page": 236,
+     "printed_page": 213,
+     "anchors": 41
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2960,
+   "anchor_count": 1,
+   "candidate_pages": [
+    {
+     "pdf_page": 236,
+     "printed_page": 213,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2961,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2962,
+   "anchor_count": 30,
+   "candidate_pages": [
+    {
+     "pdf_page": 236,
+     "printed_page": 213,
+     "anchors": 30
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2963,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2964,
+   "anchor_count": 70,
+   "candidate_pages": [
+    {
+     "pdf_page": 236,
+     "printed_page": 213,
+     "anchors": 70
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2965,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2966,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 237,
+     "printed_page": 214,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2967,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2968,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 237,
+     "printed_page": 214,
+     "anchors": 10
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2969,
+   "anchor_count": 16,
+   "candidate_pages": [
+    {
+     "pdf_page": 237,
+     "printed_page": 214,
+     "anchors": 16
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2970,
+   "anchor_count": 25,
+   "candidate_pages": [
+    {
+     "pdf_page": 237,
+     "printed_page": 214,
+     "anchors": 25
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2971,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2972,
+   "anchor_count": 13,
+   "candidate_pages": [
+    {
+     "pdf_page": 237,
+     "printed_page": 214,
+     "anchors": 13
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2973,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2974,
+   "anchor_count": 14,
+   "candidate_pages": [
+    {
+     "pdf_page": 237,
+     "printed_page": 214,
+     "anchors": 14
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2975,
+   "anchor_count": 8,
+   "candidate_pages": [
+    {
+     "pdf_page": 237,
+     "printed_page": 214,
+     "anchors": 5
+    },
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2976,
+   "anchor_count": 17,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 17
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2977,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 7
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2978,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2979,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 10
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2980,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2981,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2982,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2983,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2984,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2985,
+   "anchor_count": 56,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 56
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2986,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2987,
+   "anchor_count": 38,
+   "candidate_pages": [
+    {
+     "pdf_page": 238,
+     "printed_page": 215,
+     "anchors": 19
+    },
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 16
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2988,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2989,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2990,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2991,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2992,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2993,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 10
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2994,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2995,
+   "anchor_count": 26,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 26
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2996,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2997,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2998,
+   "anchor_count": 17,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 17
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 2999,
+   "anchor_count": 15,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 15
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3000,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3001,
+   "anchor_count": 15,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 15
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3002,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3003,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3004,
+   "anchor_count": 40,
+   "candidate_pages": [
+    {
+     "pdf_page": 240,
+     "printed_page": 217,
+     "anchors": 30
+    },
+    {
+     "pdf_page": 239,
+     "printed_page": 216,
+     "anchors": 8
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3005,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 240,
+     "printed_page": 217,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3006,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 240,
+     "printed_page": 217,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3007,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3008,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 240,
+     "printed_page": 217,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3009,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3010,
+   "anchor_count": 62,
+   "candidate_pages": [
+    {
+     "pdf_page": 240,
+     "printed_page": 217,
+     "anchors": 61
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3011,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3012,
+   "anchor_count": 52,
+   "candidate_pages": [
+    {
+     "pdf_page": 240,
+     "printed_page": 217,
+     "anchors": 52
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3013,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3014,
+   "anchor_count": 15,
+   "candidate_pages": [
+    {
+     "pdf_page": 240,
+     "printed_page": 217,
+     "anchors": 15
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3015,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3016,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 240,
+     "printed_page": 217,
+     "anchors": 7
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3017,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3018,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3019,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3020,
+   "anchor_count": 21,
+   "candidate_pages": [
+    {
+     "pdf_page": 241,
+     "printed_page": 218,
+     "anchors": 21
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3021,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3022,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 241,
+     "printed_page": 218,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3023,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3024,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 241,
+     "printed_page": 218,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3025,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3026,
+   "anchor_count": 12,
+   "candidate_pages": [
+    {
+     "pdf_page": 241,
+     "printed_page": 218,
+     "anchors": 11
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3027,
+   "anchor_count": 27,
+   "candidate_pages": [
+    {
+     "pdf_page": 241,
+     "printed_page": 218,
+     "anchors": 27
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3028,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3029,
+   "anchor_count": 28,
+   "candidate_pages": [
+    {
+     "pdf_page": 241,
+     "printed_page": 218,
+     "anchors": 28
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3030,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3031,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 241,
+     "printed_page": 218,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3032,
+   "anchor_count": 62,
+   "candidate_pages": [
+    {
+     "pdf_page": 241,
+     "printed_page": 218,
+     "anchors": 39
+    },
+    {
+     "pdf_page": 242,
+     "printed_page": 219,
+     "anchors": 22
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3033,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 242,
+     "printed_page": 219,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3034,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 242,
+     "printed_page": 219,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3035,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3036,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3037,
+   "anchor_count": 25,
+   "candidate_pages": [
+    {
+     "pdf_page": 242,
+     "printed_page": 219,
+     "anchors": 25
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3038,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3039,
+   "anchor_count": 57,
+   "candidate_pages": [
+    {
+     "pdf_page": 242,
+     "printed_page": 219,
+     "anchors": 52
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3040,
+   "anchor_count": 16,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 16
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3041,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3042,
+   "anchor_count": 27,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 27
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3043,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3044,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3045,
+   "anchor_count": 33,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 33
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3046,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3047,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3048,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3049,
+   "anchor_count": 9,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3050,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 10
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3051,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3052,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3053,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3054,
+   "anchor_count": 18,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 18
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3055,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3056,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3057,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3058,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3059,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3060,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3061,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3062,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3063,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3064,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3065,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    },
+    {
+     "pdf_page": 243,
+     "printed_page": 220,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3066,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3067,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3068,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3069,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3070,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3071,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3072,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3073,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3074,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3075,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3076,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3077,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3078,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3079,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3080,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3081,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3082,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3083,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3084,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3085,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3086,
+   "anchor_count": 1,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3087,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 7
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3088,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3089,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3090,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3091,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3092,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3093,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3094,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3095,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3096,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3097,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3098,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3099,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3100,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3101,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3102,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3103,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3104,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3105,
+   "anchor_count": 15,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 15
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3106,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3107,
+   "anchor_count": 32,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 32
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3108,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3109,
+   "anchor_count": 9,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3110,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3111,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3112,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3113,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3114,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3115,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 244,
+     "printed_page": 221,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3116,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3117,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3118,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3119,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3120,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3121,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3122,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3123,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3124,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3125,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3126,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3127,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3128,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3129,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3130,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3131,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3132,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3133,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 7
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3134,
+   "anchor_count": 9,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3135,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3136,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3137,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3138,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3139,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3140,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3141,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3142,
+   "anchor_count": 12,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 12
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3143,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3144,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3145,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3146,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3147,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 7
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3148,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3149,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3150,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3151,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3152,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3153,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3154,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3155,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3156,
+   "anchor_count": 12,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 12
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3157,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3158,
+   "anchor_count": 1,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3159,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 245,
+     "printed_page": 222,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3160,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3161,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3162,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3163,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3164,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3165,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3166,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3167,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3168,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3169,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3170,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3171,
+   "anchor_count": 8,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 8
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3172,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3173,
+   "anchor_count": 8,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 8
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3174,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3175,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3176,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3177,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3178,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3179,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3180,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3181,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3182,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3183,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3184,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3185,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3186,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3187,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 246,
+     "printed_page": 223,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3188,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3189,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3190,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3191,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3192,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3193,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3194,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3195,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3196,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3197,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3198,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3199,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3200,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3201,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3202,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3203,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3204,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3205,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3206,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3207,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3208,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3209,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3210,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3211,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3212,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 4
+    },
+    {
+     "pdf_page": 236,
+     "printed_page": 213,
+     "anchors": 1
+    },
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3213,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3214,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3215,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3216,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3217,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3218,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3219,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3220,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3221,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3222,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3223,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3224,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3225,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3226,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3227,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3228,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3229,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3230,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3231,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3232,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3233,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3234,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3235,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3236,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3237,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3238,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3239,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3240,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3241,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3242,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3243,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3244,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3245,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3246,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3247,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3248,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3249,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3250,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3251,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3252,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3253,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3254,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3255,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3256,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3257,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3258,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3259,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3260,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3261,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3262,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3263,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3264,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3265,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3266,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3267,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3268,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3269,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3270,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3271,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3272,
+   "anchor_count": 9,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3273,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3274,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3275,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3276,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3277,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3278,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3279,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3280,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3281,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3282,
+   "anchor_count": 9,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3283,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3284,
+   "anchor_count": 83,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 83
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3285,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3286,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3287,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3288,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3289,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3290,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3291,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3292,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3293,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3294,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3295,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3296,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3297,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3298,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3299,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3300,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3301,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3302,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3303,
+   "anchor_count": 11,
+   "candidate_pages": [
+    {
+     "pdf_page": 248,
+     "printed_page": 225,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3304,
+   "anchor_count": 25,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 25
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3305,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3306,
+   "anchor_count": 17,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 17
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3307,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3308,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3309,
+   "anchor_count": 24,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 24
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3310,
+   "anchor_count": 13,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 13
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3311,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3312,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3313,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3314,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3315,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3316,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3317,
+   "anchor_count": 14,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 14
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3318,
+   "anchor_count": 15,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 15
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3319,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3320,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3321,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3322,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3323,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3324,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3325,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3326,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3327,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3328,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3329,
+   "anchor_count": 39,
+   "candidate_pages": [
+    {
+     "pdf_page": 250,
+     "printed_page": 227,
+     "anchors": 26
+    },
+    {
+     "pdf_page": 249,
+     "printed_page": 226,
+     "anchors": 12
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3330,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3331,
+   "anchor_count": 35,
+   "candidate_pages": [
+    {
+     "pdf_page": 250,
+     "printed_page": 227,
+     "anchors": 35
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3332,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 250,
+     "printed_page": 227,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3333,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 250,
+     "printed_page": 227,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3334,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3335,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 250,
+     "printed_page": 227,
+     "anchors": 2
+    },
+    {
+     "pdf_page": 252,
+     "printed_page": 229,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3336,
+   "anchor_count": 77,
+   "candidate_pages": [
+    {
+     "pdf_page": 250,
+     "printed_page": 227,
+     "anchors": 75
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3337,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3338,
+   "anchor_count": 19,
+   "candidate_pages": [
+    {
+     "pdf_page": 250,
+     "printed_page": 227,
+     "anchors": 19
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3339,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3340,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 251,
+     "printed_page": 228,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3341,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3342,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 251,
+     "printed_page": 228,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3343,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 251,
+     "printed_page": 228,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3344,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 251,
+     "printed_page": 228,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3345,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3346,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3347,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 251,
+     "printed_page": 228,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3348,
+   "anchor_count": 2,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3349,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3350,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3351,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3352,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 251,
+     "printed_page": 228,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3353,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3354,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3355,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3356,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 251,
+     "printed_page": 228,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3357,
+   "anchor_count": 2,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3358,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3359,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3360,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 251,
+     "printed_page": 228,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3361,
+   "anchor_count": 2,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3362,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3363,
+   "anchor_count": 4,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3364,
+   "anchor_count": 4,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3365,
+   "anchor_count": 2,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3366,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3367,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3368,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 252,
+     "printed_page": 229,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3369,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3370,
+   "anchor_count": 134,
+   "candidate_pages": [
+    {
+     "pdf_page": 252,
+     "printed_page": 229,
+     "anchors": 134
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3371,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3372,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 252,
+     "printed_page": 229,
+     "anchors": 7
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3373,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3374,
+   "anchor_count": 24,
+   "candidate_pages": [
+    {
+     "pdf_page": 252,
+     "printed_page": 229,
+     "anchors": 24
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3375,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3376,
+   "anchor_count": 13,
+   "candidate_pages": [
+    {
+     "pdf_page": 252,
+     "printed_page": 229,
+     "anchors": 9
+    },
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3377,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3378,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3379,
+   "anchor_count": 25,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 25
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3380,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3381,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 5
+    },
+    {
+     "pdf_page": 251,
+     "printed_page": 228,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3382,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3383,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3384,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3385,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3386,
+   "anchor_count": 25,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 25
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3387,
+   "anchor_count": 1,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3388,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3389,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3390,
+   "anchor_count": 15,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 15
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3391,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3392,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 7
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3393,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3394,
+   "anchor_count": 11,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 11
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3395,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3396,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 7
+    },
+    {
+     "pdf_page": 236,
+     "printed_page": 213,
+     "anchors": 1
+    },
+    {
+     "pdf_page": 247,
+     "printed_page": 224,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3397,
+   "anchor_count": 20,
+   "candidate_pages": [
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 20
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3398,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3399,
+   "anchor_count": 24,
+   "candidate_pages": [
+    {
+     "pdf_page": 254,
+     "printed_page": 231,
+     "anchors": 18
+    },
+    {
+     "pdf_page": 253,
+     "printed_page": 230,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3400,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3401,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3402,
+   "anchor_count": 72,
+   "candidate_pages": [
+    {
+     "pdf_page": 254,
+     "printed_page": 231,
+     "anchors": 72
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3403,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 254,
+     "printed_page": 231,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3404,
+   "anchor_count": 26,
+   "candidate_pages": [
+    {
+     "pdf_page": 254,
+     "printed_page": 231,
+     "anchors": 26
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3405,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3406,
+   "anchor_count": 47,
+   "candidate_pages": [
+    {
+     "pdf_page": 254,
+     "printed_page": 231,
+     "anchors": 33
+    },
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 12
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3407,
+   "anchor_count": 11,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 11
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3408,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3409,
+   "anchor_count": 21,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 13
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3410,
+   "anchor_count": 21,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 21
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3411,
+   "anchor_count": 12,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 12
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3412,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3413,
+   "anchor_count": 16,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 16
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3414,
+   "anchor_count": 8,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 8
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3415,
+   "anchor_count": 23,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 23
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3416,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 10
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3417,
+   "anchor_count": 12,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 12
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3418,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 255,
+     "printed_page": 232,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3419,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3420,
+   "anchor_count": 54,
+   "candidate_pages": [
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 54
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3421,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3422,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3423,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3424,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 10
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3425,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3426,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3427,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3428,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3429,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3430,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3431,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3432,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3433,
+   "anchor_count": 1,
+   "candidate_pages": [
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3434,
+   "anchor_count": 16,
+   "candidate_pages": [
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 16
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3435,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3436,
+   "anchor_count": 27,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 20
+    },
+    {
+     "pdf_page": 256,
+     "printed_page": 233,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3437,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3438,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 8
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3439,
+   "anchor_count": 8,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 8
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3440,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3441,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3442,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3443,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3444,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3445,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3446,
+   "anchor_count": 8,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 8
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3447,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3448,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3449,
+   "anchor_count": 45,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 45
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3450,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3451,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 257,
+     "printed_page": 234,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3452,
+   "anchor_count": 27,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 27
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3453,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3454,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3455,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3456,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3457,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3458,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3459,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3460,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3461,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3462,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3463,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3464,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3465,
+   "anchor_count": 24,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 24
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3466,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3467,
+   "anchor_count": 3,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3468,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3469,
+   "anchor_count": 4,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3470,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3471,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3472,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3473,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3474,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3475,
+   "anchor_count": 5,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3476,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3477,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3478,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3479,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3480,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3481,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3482,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3483,
+   "anchor_count": 8,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3484,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3485,
+   "anchor_count": 27,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 27
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3486,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3487,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3488,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3489,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3490,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3491,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3492,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3493,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3494,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3495,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3496,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3497,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3498,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": true
+  },
+  {
+   "txt_line": 3499,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 258,
+     "printed_page": 235,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3500,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3501,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3502,
+   "anchor_count": 22,
+   "candidate_pages": [
+    {
+     "pdf_page": 259,
+     "printed_page": 236,
+     "anchors": 22
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3503,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3504,
+   "anchor_count": 15,
+   "candidate_pages": [
+    {
+     "pdf_page": 259,
+     "printed_page": 236,
+     "anchors": 15
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3505,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3506,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3507,
+   "anchor_count": 21,
+   "candidate_pages": [
+    {
+     "pdf_page": 259,
+     "printed_page": 236,
+     "anchors": 21
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3508,
+   "anchor_count": 17,
+   "candidate_pages": [
+    {
+     "pdf_page": 259,
+     "printed_page": 236,
+     "anchors": 17
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3509,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 259,
+     "printed_page": 236,
+     "anchors": 10
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3510,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 259,
+     "printed_page": 236,
+     "anchors": 6
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3511,
+   "anchor_count": 51,
+   "candidate_pages": [
+    {
+     "pdf_page": 260,
+     "printed_page": 237,
+     "anchors": 50
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3512,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 260,
+     "printed_page": 237,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3513,
+   "anchor_count": 69,
+   "candidate_pages": [
+    {
+     "pdf_page": 260,
+     "printed_page": 237,
+     "anchors": 69
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3514,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3515,
+   "anchor_count": 41,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 34
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3516,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3517,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3518,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3519,
+   "anchor_count": 21,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 21
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3520,
+   "anchor_count": 19,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 19
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3521,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3522,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3523,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3524,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3525,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 3
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3526,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3527,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3528,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3529,
+   "anchor_count": 6,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3530,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3531,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3532,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3533,
+   "anchor_count": 10,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 10
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3534,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3535,
+   "anchor_count": 9,
+   "candidate_pages": [
+    {
+     "pdf_page": 261,
+     "printed_page": 238,
+     "anchors": 9
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3536,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3537,
+   "anchor_count": 50,
+   "candidate_pages": [
+    {
+     "pdf_page": 262,
+     "printed_page": 239,
+     "anchors": 50
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3538,
+   "anchor_count": 1,
+   "candidate_pages": [
+    {
+     "pdf_page": 262,
+     "printed_page": 239,
+     "anchors": 1
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3539,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3540,
+   "anchor_count": 80,
+   "candidate_pages": [
+    {
+     "pdf_page": 262,
+     "printed_page": 239,
+     "anchors": 52
+    },
+    {
+     "pdf_page": 263,
+     "printed_page": 240,
+     "anchors": 27
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3541,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3542,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3543,
+   "anchor_count": 11,
+   "candidate_pages": [
+    {
+     "pdf_page": 263,
+     "printed_page": 240,
+     "anchors": 11
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3544,
+   "anchor_count": 46,
+   "candidate_pages": [
+    {
+     "pdf_page": 263,
+     "printed_page": 240,
+     "anchors": 46
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3545,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3546,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3547,
+   "anchor_count": 10,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3548,
+   "anchor_count": 5,
+   "candidate_pages": [
+    {
+     "pdf_page": 264,
+     "printed_page": 241,
+     "anchors": 5
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3549,
+   "anchor_count": 7,
+   "candidate_pages": [
+    {
+     "pdf_page": 264,
+     "printed_page": 241,
+     "anchors": 7
+    },
+    {
+     "pdf_page": 263,
+     "printed_page": 240,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3550,
+   "anchor_count": 4,
+   "candidate_pages": [
+    {
+     "pdf_page": 264,
+     "printed_page": 241,
+     "anchors": 4
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3551,
+   "anchor_count": 13,
+   "candidate_pages": [
+    {
+     "pdf_page": 264,
+     "printed_page": 241,
+     "anchors": 13
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3552,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 264,
+     "printed_page": 241,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3553,
+   "anchor_count": 0,
+   "candidate_pages": [],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3554,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 264,
+     "printed_page": 241,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  },
+  {
+   "txt_line": 3555,
+   "anchor_count": 2,
+   "candidate_pages": [
+    {
+     "pdf_page": 264,
+     "printed_page": 241,
+     "anchors": 2
+    }
+   ],
+   "possible_detached_symbol_fragment": false
+  }
+ ],
+ "review_note": "Anchor matches locate candidate pages, not proof of OCR accuracy. Formula and diagram evidence is reviewed separately."
+}
